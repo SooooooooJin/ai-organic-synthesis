@@ -1,0 +1,209 @@
+[
+  {
+    "route": {
+      "format_version": "routejson-1.0",
+      "metadata": {},
+      "steps": [
+        {
+          "conditions": "Standard peptide coupling conditions using a coupling reagent to activate the carboxylic acid for nucleophilic attack by the amine.",
+          "description": "Disconnection of the central amide bond to yield 2-amino-4-methylaniline derivative (with 3-pyridylpyrimidine amine) and 3-(dimethylaminomethyl)benzoic acid as precursors.",
+          "id": "S1",
+          "kind": "key",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 6,
+              "map_b": 7,
+              "op": "break_bond"
+            }
+          ],
+          "rationale": "The strategy specifies forming the central amide bond by coupling the amine component (2-amino-4-methylaniline with pre-installed 3-pyridylpyrimidine) with the acid component (3-(dimethylaminomethyl)benzoic acid). This disconnection directly reverses that amide coupling, yielding the two key building blocks."
+        },
+        {
+          "conditions": "Basic conditions in a polar aprotic solvent at elevated temperature, typical for nucleophilic aromatic substitution.",
+          "description": "Nucleophilic aromatic substitution of 2-amino-4-methylaniline on 2-chloro-6-(pyridin-3-yl)pyrimidine to form the N-aryl bond connecting the aniline to the pyrimidine ring.",
+          "id": "S2",
+          "kind": "key",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 25,
+              "map_b": 26,
+              "op": "break_bond"
+            },
+            {
+              "map_idx": 25,
+              "n": 2,
+              "op": "set_explicit_h"
+            },
+            {
+              "fragment_smiles": "*Cl",
+              "map_idx": 26,
+              "op": "add_group",
+              "order": 1
+            }
+          ],
+          "rationale": "The strategy specifies installing the 3-pyridylpyrimidine via nucleophilic aromatic substitution on a 2-chloropyrimidine. This disconnection reverses that SNAr reaction, yielding the free 2-amino-4-methylaniline and the 2-chloro-6-(pyridin-3-yl)pyrimidine precursor."
+        },
+        {
+          "conditions": "Basic conditions in a polar aprotic solvent, typical for nucleophilic substitution.",
+          "description": "Disconnection of the C-N bond between the benzylic carbon and the piperazine nitrogen to yield 3-(chloromethyl)benzoic acid and 1-methylpiperazine.",
+          "id": "S3",
+          "kind": "supporting",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 13,
+              "map_b": 14,
+              "op": "break_bond"
+            },
+            {
+              "fragment_smiles": "*Cl",
+              "map_idx": 13,
+              "op": "add_group",
+              "order": 1
+            },
+            {
+              "map_idx": 14,
+              "n": 1,
+              "op": "set_explicit_h"
+            }
+          ],
+          "rationale": "The acid component 3-((4-methylpiperazin-1-yl)methyl)benzoic acid can be synthesized by nucleophilic substitution of 3-(chloromethyl)benzoic acid with 1-methylpiperazine. This disconnection reverses that SN2 reaction, yielding the alkyl halide and the secondary amine as precursors."
+        },
+        {
+          "conditions": "Palladium catalyst, base, and inert atmosphere in a polar aprotic solvent at elevated temperature.",
+          "description": "Disconnection of the pyridyl-pyrimidine bond via Suzuki cross-coupling to yield 2-chloropyrimidine and pyridin-3-ylboronic acid.",
+          "id": "S4",
+          "kind": "key",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 30,
+              "map_b": 31,
+              "op": "break_bond"
+            },
+            {
+              "map_idx": 30,
+              "n": 1,
+              "op": "set_explicit_h"
+            },
+            {
+              "fragment_smiles": "*B(O)O",
+              "map_idx": 31,
+              "op": "add_group",
+              "order": 1
+            }
+          ],
+          "rationale": "The 3-pyridylpyrimidine moiety can be constructed via palladium-catalyzed Suzuki coupling of 2-chloropyrimidine with pyridin-3-ylboronic acid, selectively installing the pyridyl group at the 6-position of the pyrimidine ring. This provides the 2-chloro-6-(pyridin-3-yl)pyrimidine intermediate needed for the subsequent SNAr with 2-amino-4-methylaniline."
+        }
+      ],
+      "target": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([NH:6][C:7](=[O:8])[c:9]2[cH:10][cH:11][c:12]([CH2:13][N:14]3[CH2:15][CH2:16][N:17]([CH3:18])[CH2:19][CH2:20]3)[cH:21][cH:22]2)[cH:23][c:24]1[NH:25][c:26]1[n:27][cH:28][cH:29][c:30](-[c:31]2[cH:32][cH:33][cH:34][n:35][cH:36]2)[n:37]1"
+    },
+    "status": "ok",
+    "strategy": "Form the central amide bond by coupling 2-amino-4-methylaniline (with the 3-pyridylpyrimidine amine pre-installed via nucleophilic aromatic substitution on a 2-chloropyrimidine) with 3-(dimethylaminomethyl)benzoic acid using standard peptide coupling reagents.",
+    "termination": "model_finished"
+  },
+  {
+    "route": {
+      "format_version": "routejson-1.0",
+      "metadata": {},
+      "steps": [],
+      "target": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([NH:6][C:7](=[O:8])[c:9]2[cH:10][cH:11][c:12]([CH2:13][N:14]3[CH2:15][CH2:16][N:17]([CH3:18])[CH2:19][CH2:20]3)[cH:21][cH:22]2)[cH:23][c:24]1[NH:25][c:26]1[n:27][cH:28][cH:29][c:30](-[c:31]2[cH:32][cH:33][cH:34][n:35][cH:36]2)[n:37]1"
+    },
+    "status": "ok",
+    "strategy": "Form the C-N bond between the toluene core and the pyrimidine ring via Buchwald-Hartwig amination between 4-methyl-3-(3-(dimethylaminomethyl)benzamido)aniline and 2-chloro-4-(3-pyridyl)pyrimidine, using a palladium catalyst system tolerant of the pyridine nitrogen.",
+    "termination": "model_finished"
+  },
+  {
+    "route": {
+      "format_version": "routejson-1.0",
+      "metadata": {},
+      "steps": [
+        {
+          "conditions": "Transition-metal-catalyzed cross-coupling under basic conditions in a polar solvent at elevated temperature under inert atmosphere.",
+          "description": "Suzuki-Miyaura cross-coupling between 2-chloropyrimidine and 3-pyridylboronic acid to form the pyrimidine-pyridine biaryl bond.",
+          "id": "S1",
+          "kind": "key",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 30,
+              "map_b": 31,
+              "op": "break_bond"
+            },
+            {
+              "fragment_smiles": "*Cl",
+              "map_idx": 30,
+              "op": "add_group",
+              "order": 1
+            },
+            {
+              "fragment_smiles": "*B(O)O",
+              "map_idx": 31,
+              "op": "add_group",
+              "order": 1
+            }
+          ],
+          "rationale": "This disconnection forms the biaryl bond between the pyrimidine and pyridine rings via Suzuki-Miyaura cross-coupling, which is the key step in the strategy for constructing the pyrimidine-pyridine scaffold."
+        },
+        {
+          "conditions": "Copper-catalyzed C-N coupling under basic conditions in a polar aprotic solvent at elevated temperature under inert atmosphere.",
+          "description": "Copper-catalyzed C-N coupling between the pyrimidine and phenyl fragments to form the C-N bond in the target molecule.",
+          "id": "S2",
+          "kind": "key",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 25,
+              "map_b": 26,
+              "op": "break_bond"
+            },
+            {
+              "fragment_smiles": "*Cl",
+              "map_idx": 26,
+              "op": "add_group",
+              "order": 1
+            },
+            {
+              "map_idx": 25,
+              "n": 2,
+              "op": "set_explicit_h"
+            }
+          ],
+          "rationale": "This disconnection forms the C-N bond between the phenyl fragment and the pyrimidine ring via copper-catalyzed C-N coupling, which is the second key step in the strategy for constructing the target molecule. The pyrimidine precursor (2,4-dichloropyrimidine) undergoes selective Suzuki coupling at the C2 position to install the pyridine ring, followed by C-N coupling at the C4 position to attach the phenyl fragment."
+        },
+        {
+          "conditions": "Amide formation under basic conditions in a polar aprotic solvent at ambient temperature.",
+          "description": "Retrosynthetic disconnection of the amide C-N bond to reveal the amine and acid chloride precursors for the amide side chain.",
+          "id": "S3",
+          "kind": "supporting",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 6,
+              "map_b": 7,
+              "op": "break_bond"
+            },
+            {
+              "fragment_smiles": "*Cl",
+              "map_idx": 7,
+              "op": "add_group",
+              "order": 1
+            },
+            {
+              "map_idx": 6,
+              "n": 2,
+              "op": "set_explicit_h"
+            }
+          ],
+          "rationale": "The amide bond in the 4-methyl-3-amidophenyl fragment is disconnected to reveal a simpler aniline derivative and an acid chloride. This is a supporting step that simplifies the aniline precursor for the copper-catalyzed C-N coupling."
+        }
+      ],
+      "target": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([NH:6][C:7](=[O:8])[c:9]2[cH:10][cH:11][c:12]([CH2:13][N:14]3[CH2:15][CH2:16][N:17]([CH3:18])[CH2:19][CH2:20]3)[cH:21][cH:22]2)[cH:23][c:24]1[NH:25][c:26]1[n:27][cH:28][cH:29][c:30](-[c:31]2[cH:32][cH:33][cH:34][n:35][cH:36]2)[n:37]1"
+    },
+    "status": "ok",
+    "strategy": "Construct the pyrimidine-pyridine biaryl scaffold via Suzuki-Miyaura cross-coupling between 2-chloropyrimidine and 3-pyridylboronic acid pinacol ester, then attach the resulting 4-aminopyrimidine to the 4-methyl-3-amidophenyl fragment via copper-catalyzed C-N coupling.",
+    "termination": "model_finished"
+  }
+]

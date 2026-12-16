@@ -208,7 +208,9 @@ index 8715d5c..8f059a1 100644
 +        pending: list[tuple[str, str]] = []  # (call id, tool name) awaiting a tool message
 +        for message in request.messages:
 +            if message.role == "assistant":
-+                entry: dict[str, Any] = {"role": "assistant", "content": message.content or None}
++                # 이 게이트웨이는 content 가 null 이면 "필수 항목 없음"(400)으로 돌려준다.
++                # 도구 호출만 있는 조수 메시지도 빈 문자열을 넣어 보낸다.
++                entry: dict[str, Any] = {"role": "assistant", "content": message.content or ""}
 +                if message.tool_calls:
 +                    entry["tool_calls"] = [self._wire_tool_call(c) for c in message.tool_calls]
 +                    pending = [(c.id, c.name) for c in message.tool_calls]

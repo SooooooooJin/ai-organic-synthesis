@@ -1,0 +1,8 @@
+{
+  "origin": "generated",
+  "strategies": [
+    "Form the central amide bond by coupling 2-amino-4-methylaniline (with the 3-pyridylpyrimidine amine pre-installed via nucleophilic aromatic substitution on a 2-chloropyrimidine) with 3-(dimethylaminomethyl)benzoic acid using standard peptide coupling reagents.",
+    "Form the C-N bond between the toluene core and the pyrimidine ring via Buchwald-Hartwig amination between 4-methyl-3-(3-(dimethylaminomethyl)benzamido)aniline and 2-chloro-4-(3-pyridyl)pyrimidine, using a palladium catalyst system tolerant of the pyridine nitrogen.",
+    "Construct the pyrimidine-pyridine biaryl scaffold via Suzuki-Miyaura cross-coupling between 2-chloropyrimidine and 3-pyridylboronic acid pinacol ester, then attach the resulting 4-aminopyrimidine to the 4-methyl-3-amidophenyl fragment via copper-catalyzed C-N coupling."
+  ]
+}

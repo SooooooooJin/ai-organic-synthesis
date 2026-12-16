@@ -27,6 +27,7 @@ description: 물질 이름과 SMILES가 주어지면 합성 경로·반응 조�
 | v1.8 (2026-12-17) | 물질을 고른 이유가 입력에 없어 보고서 1절이 한 줄로 끝나서, `input.json`의 `selection_reason`을 필수 입력으로 두고 1절이 그것을 근거로 쓰게 함. README.md를 추가해 재현 환경과 실행 순서를 적음 |
 | v1.9 (2026-12-17) | `summary.json`의 `yields.reasons`가 첫 단계 이유만 담아 뒤 단계의 이유가 사라져서, 단계별 `reasons_by_step`으로 바꿈. 보고서 4절은 단계마다 그 단계의 이유를 쓴다 |
 | v2.0 (2026-12-17) | 파클리탁셀이 경로 없이 끝나 조건·수율 모델에 넣을 입력이 없었는데 그때의 절차가 없어서, 경로가 없는 물질을 다루는 규칙을 실패 절에 더함 |
+| v2.1 (2026-12-17) | SynthEx 절에 배포본 수정 사실, 실행 명령, 추론 수준을 적음. medium 과 high 를 비교해 `route_thinking_level`을 `medium`으로 고정함(high 는 6배 비싸고 결과가 나아지지 않았다) |
 
 # 작성 주체
 
@@ -156,6 +157,16 @@ report/
 
 - **입력** ReactionJSON, RouteJSON. 새 목표 물질에는 LLM 호출이 필요해 키와 비용이 든다.
 - **실행** `run_models.py`에 포함되지 않는다. 오프라인 데모는 키 없이 실행되지만 LLM 응답이 시뮬레이션이다.
+- **배포본 수정** 배포본은 모델 어댑터가 Google Gen AI SDK 하나뿐이라 `GEMINI_API_KEY`를 요구한다. 수업 게이트웨이를 쓰려고 `provider: openai_compatible`과 어댑터를 더했다. 패치는 `results/aspirin/extra/synthex_gateway_adapter.patch`에 있고, 설정은 같은 폴더의 `synthex.solar.yml`(Solar Pro 4)과 `synthex.aimy.yml`이다. 보고서에는 **모델을 고쳐서 실행했다**고 쓴다.
+- **추론 수준** `route_thinking_level`은 `medium`으로 둔다. 같은 입력에 `medium`과 `high`를 각각 한 번 돌려 비교했다. `high`는 경로 단계가 16.1분에서 36.6분으로 늘고 토큰이 356,266개에서 2,131,391개로 늘었으나, 단계가 비는 경로와 출발 물질 이름 오류는 그대로였다. 전략 단계(`strategy_thinking_level`)는 `high`에서 중간체를 지목하므로 켤 수 있다.
+- **실행 방법**
+
+  ```
+  uv run --env-file .env --python 3.11 --frozen synthex stage strategies '<목표 SMILES>' \
+      --config configs/synthex.solar.yml --output runs/<이름> --target-id <이름>
+  uv run --env-file .env --python 3.11 --frozen synthex stage routes runs/<이름> \
+      --config configs/synthex.solar.yml
+  ```
 - **출력** 원본 응답과 로그를 `raw/`에 그대로 보존한다.
 - **해석 주의** 데모 결과를 실제 예측으로 쓰지 않는다. 자동 실행이 끝까지 완료되지 않을 수 있다. 실행했다면 완료한 단계와 실패 지점을 쓰고, 실행하지 않았다면 사용하지 않았다고 쓴다.
 
