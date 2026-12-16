@@ -1,0 +1,13 @@
+﻿forward_step,model,rank,components,temperature_C,score,adoption,review_flags
+1,ASKCOS,1,DMF + 물 + 수소화나트륨,17.40,0.01203,미채택(성분 충돌),수소화물과 물·알코올이 한 후보에 있다. 수소화물이 양성자와 반응해 H2를 내며 소모된다.
+1,ASKCOS,2,DMF + 수소화나트륨,18.13,0.01162,채택,
+1,ASKCOS,3,물 + 수산화나트륨,38.92,0.00930,대안,
+1,Parrot,1,"solvent1: 물, reagent1: 수산화나트륨",,-1.5778,채택,
+1,Parrot,2,"solvent1: 아세톤, reagent1: 탄산칼륨",,-2.1181,대안,
+1,Parrot,3,"solvent1: 2-뷰타논, reagent1: 탄산칼륨",,-2.4582,대안,
+2,ASKCOS,1,이소프로판올,56.46,0.18382,채택,
+2,ASKCOS,2,메탄올,45.73,0.17717,대안,
+2,ASKCOS,3,에탄올,56.75,0.09079,대안,
+2,Parrot,1,solvent1: 이소프로판올,,-0.7258,채택,
+2,Parrot,2,solvent1: 메탄올,,-1.666,대안,
+2,Parrot,3,solvent1: tert-뷰탄올,,-2.5224,대안,

@@ -1,0 +1,3 @@
+﻿forward_step,id,yieldbert_raw_percent,drfp_raw_percent,drfp_tree_std_pp,check_1_reaction_in_scope,check_2_condition_components_present,yieldbert_applicable,drfp_applicable,reported_yield_percent
+1,U2,27.66,34.34,29.80,False,False,False,False,
+2,U1,60.49,38.63,29.42,False,False,False,False,

@@ -1,0 +1,22 @@
+{
+  "name": "documented_catalog_20261028",
+  "scope": "Supplier catalog identity only; no live inventory, price, shipping, procurement, or experimental verification. Original ZINC snapshot is unchanged.",
+  "entries": [
+    {
+      "name": "epichlorohydrin",
+      "smiles": "ClCC1CO1",
+      "inchi_key": "BRLQWZUYTZBJKN-UHFFFAOYSA-N",
+      "cas": "106-89-8",
+      "pubchem_cid": 7835,
+      "catalog_source": "Sigma-Aldrich",
+      "catalog_product_id": "45340",
+      "accessed": "2026-10-28",
+      "source_urls": [
+        "https://www.sigmaaldrich.com/US/en/product/sial/45340",
+        "https://pubchem.ncbi.nlm.nih.gov/compound/7835"
+      ],
+      "not_in_original_zinc_snapshot": true,
+      "stereochemistry": "unspecified"
+    }
+  ]
+}

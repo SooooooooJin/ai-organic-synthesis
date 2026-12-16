@@ -1,0 +1,25 @@
+{
+  "model": "DRFP 2048/radius-3/H-explicit + random forest",
+  "dataset_path": "data/az/az-2048-3-true.pkl.gz",
+  "route_step_results": [
+    {
+      "unique_step_id": "U2",
+      "forward_reaction_smiles": "Nc1ccccc1S.ClCCNCCCl>>Sc1ccccc1N1CCNCC1",
+      "reaction_class": "unclassified",
+      "raw_model_output_percent": 34.33991925160946,
+      "tree_prediction_standard_deviation_percentage_points": 29.798492880274516,
+      "applicable_as_yield_prediction": false,
+      "applicability_reason": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다."
+    },
+    {
+      "unique_step_id": "U1",
+      "forward_reaction_smiles": "Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "unclassified",
+      "raw_model_output_percent": 38.62578004725822,
+      "tree_prediction_standard_deviation_percentage_points": 29.417848206378846,
+      "applicable_as_yield_prediction": false,
+      "applicability_reason": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다."
+    }
+  ],
+  "route_ranking_permitted": false
+}

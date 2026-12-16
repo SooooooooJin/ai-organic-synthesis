@@ -1,0 +1,401 @@
+{
+  "target": {
+    "name": "vortioxetine",
+    "name_ko": "보르티옥세틴",
+    "smiles": "Cc1ccc(Sc2ccccc2N3CCNCC3)c(C)c1"
+  },
+  "route": {
+    "target_smiles": "Cc1ccc(Sc2ccccc2N3CCNCC3)c(C)c1",
+    "target_in_original_stock": false,
+    "search": {
+      "aizynthfinder_version": "4.4.1",
+      "policy": "uspto",
+      "iterations": 300,
+      "time_limit_s": 90,
+      "max_transforms": 5,
+      "seed": 42,
+      "routes_generated": 453,
+      "routes_solved": 217,
+      "routes_exported": 25,
+      "stock_solved_multistep_routes": 21,
+      "stock_sources": [
+        "zinc"
+      ],
+      "catalog_entries": 0
+    },
+    "plain_run": {
+      "policy": "uspto",
+      "stock": "zinc",
+      "iterations": 180,
+      "time_limit_s": 30,
+      "top_score": 0.9976,
+      "top_route_steps": 1,
+      "top_route_precursors": [
+        {
+          "smiles": "Cc1ccc(S)c(C)c1",
+          "name_ko": "2,4-다이메틸벤젠싸이올"
+        },
+        {
+          "smiles": "Clc1ccccc1N1CCNCC1",
+          "name_ko": "1-(2-클로로페닐)피페라진"
+        }
+      ],
+      "multistep_solved_routes": 21
+    },
+    "steps": [
+      {
+        "forward_step": 1,
+        "id": "U2",
+        "reaction_smiles": "Nc1ccccc1S.ClCCNCCCl>>Sc1ccccc1N1CCNCC1",
+        "reaction_class": "unclassified",
+        "reaction_class_ko": "반응 유형 미확인",
+        "reactants": [
+          {
+            "smiles": "Nc1ccccc1S",
+            "name_ko": "2-아미노벤젠싸이올",
+            "stock": "ZINC"
+          },
+          {
+            "smiles": "ClCCNCCCl",
+            "name_ko": "비스(2-클로로에틸)아민",
+            "stock": "ZINC"
+          }
+        ],
+        "products": [
+          {
+            "smiles": "Sc1ccccc1N1CCNCC1",
+            "name_ko": "2-(피페라진-1-일)벤젠싸이올"
+          }
+        ],
+        "policy_name": "uspto",
+        "policy_probability": 0.1966,
+        "template_label": "0.0 Unrecognized"
+      },
+      {
+        "forward_step": 2,
+        "id": "U1",
+        "reaction_smiles": "Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+        "reaction_class": "unclassified",
+        "reaction_class_ko": "반응 유형 미확인",
+        "reactants": [
+          {
+            "smiles": "Cc1ccc(N)c(C)c1",
+            "name_ko": "2,4-다이메틸아닐린",
+            "stock": "ZINC"
+          },
+          {
+            "smiles": "Sc1ccccc1N1CCNCC1",
+            "name_ko": "2-(피페라진-1-일)벤젠싸이올",
+            "stock": "앞 단계 생성물"
+          }
+        ],
+        "products": [
+          {
+            "smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+            "name_ko": "보르티옥세틴"
+          }
+        ],
+        "policy_name": "uspto",
+        "policy_probability": 0.5792,
+        "template_label": "0.0 Unrecognized"
+      }
+    ]
+  },
+  "conditions": {
+    "U2": {
+      "askcos": [
+        {
+          "rank": 1,
+          "components": [
+            {
+              "smiles": "O=C(O[K])O[K]",
+              "name_ko": "탄산칼륨"
+            },
+            {
+              "smiles": "CCCCO",
+              "name_ko": "1-뷰탄올"
+            }
+          ],
+          "temperature_K": 346.08,
+          "temperature_C": 72.93,
+          "score": 0.0607,
+          "review_flags": [],
+          "adoption": "채택"
+        },
+        {
+          "rank": 2,
+          "components": [
+            {
+              "smiles": "CCCCO",
+              "name_ko": "1-뷰탄올"
+            }
+          ],
+          "temperature_K": 353.77,
+          "temperature_C": 80.62,
+          "score": 0.06057,
+          "review_flags": [],
+          "adoption": "대안"
+        },
+        {
+          "rank": 3,
+          "components": [
+            {
+              "smiles": "Clc1ccccc1",
+              "name_ko": "클로로벤젠"
+            }
+          ],
+          "temperature_K": 388.42,
+          "temperature_C": 115.27,
+          "score": 0.03596,
+          "review_flags": [],
+          "adoption": "대안"
+        }
+      ],
+      "parrot": [
+        {
+          "rank": 1,
+          "slots": {
+            "solvent1": {
+              "smiles": "CCO",
+              "name_ko": "에탄올"
+            },
+            "reagent1": {
+              "smiles": "Cl",
+              "name_ko": "염화수소"
+            },
+            "reagent2": {
+              "smiles": "O=C([O-])[O-].[K+].[K+]",
+              "name_ko": "탄산칼륨"
+            }
+          },
+          "score": -0.8452,
+          "review_flags": [
+            "강산과 염기가 한 후보에 있다. 서로 중화되어 둘 다 소모된다."
+          ],
+          "adoption": "미채택(성분 충돌)"
+        },
+        {
+          "rank": 2,
+          "slots": {
+            "solvent1": {
+              "smiles": "Clc1ccccc1",
+              "name_ko": "클로로벤젠"
+            },
+            "reagent1": {
+              "smiles": "Cl",
+              "name_ko": "염화수소"
+            }
+          },
+          "score": -2.3033,
+          "review_flags": [],
+          "adoption": "채택"
+        },
+        {
+          "rank": 3,
+          "slots": {
+            "solvent1": {
+              "smiles": "CN(C)C=O",
+              "name_ko": "DMF"
+            },
+            "reagent1": {
+              "smiles": "Cl",
+              "name_ko": "염화수소"
+            },
+            "reagent2": {
+              "smiles": "O=C([O-])[O-].[K+].[K+]",
+              "name_ko": "탄산칼륨"
+            }
+          },
+          "score": -3.6402,
+          "review_flags": [
+            "강산과 염기가 한 후보에 있다. 서로 중화되어 둘 다 소모된다."
+          ],
+          "adoption": "미채택(성분 충돌)"
+        }
+      ],
+      "top1_common_components": [
+        "탄산칼륨"
+      ]
+    },
+    "U1": {
+      "askcos": [
+        {
+          "rank": 1,
+          "components": [
+            {
+              "smiles": "Clc1ccccc1",
+              "name_ko": "클로로벤젠"
+            }
+          ],
+          "temperature_K": 322.12,
+          "temperature_C": 48.97,
+          "score": 0.07451,
+          "review_flags": [],
+          "adoption": "채택"
+        },
+        {
+          "rank": 2,
+          "components": [
+            {
+              "smiles": "O=C(O[K])O[K]",
+              "name_ko": "탄산칼륨"
+            },
+            {
+              "smiles": "Clc1ccccc1",
+              "name_ko": "클로로벤젠"
+            }
+          ],
+          "temperature_K": 308.29,
+          "temperature_C": 35.14,
+          "score": 0.013,
+          "review_flags": [],
+          "adoption": "대안"
+        },
+        {
+          "rank": 3,
+          "components": [
+            {
+              "smiles": "CN(C)C=O",
+              "name_ko": "DMF"
+            },
+            {
+              "smiles": "O=C(O[K])O[K]",
+              "name_ko": "탄산칼륨"
+            }
+          ],
+          "temperature_K": 294.05,
+          "temperature_C": 20.9,
+          "score": 0.01142,
+          "review_flags": [],
+          "adoption": "대안"
+        }
+      ],
+      "parrot": [
+        {
+          "rank": 1,
+          "slots": {
+            "solvent1": {
+              "smiles": "ClCCl",
+              "name_ko": "다이클로로메테인"
+            },
+            "reagent1": {
+              "smiles": "[Na+].[OH-]",
+              "name_ko": "수산화나트륨"
+            }
+          },
+          "score": -2.7534,
+          "review_flags": [],
+          "adoption": "채택"
+        },
+        {
+          "rank": 2,
+          "slots": {
+            "solvent1": {
+              "smiles": "CCCCO",
+              "name_ko": "1-뷰탄올"
+            }
+          },
+          "score": -3.3928,
+          "review_flags": [],
+          "adoption": "대안"
+        },
+        {
+          "rank": 3,
+          "slots": {
+            "solvent1": {
+              "smiles": "CCCCO",
+              "name_ko": "1-뷰탄올"
+            },
+            "reagent1": {
+              "smiles": "[Na+].[OH-]",
+              "name_ko": "수산화나트륨"
+            }
+          },
+          "score": -3.5524,
+          "review_flags": [],
+          "adoption": "대안"
+        }
+      ],
+      "top1_common_components": []
+    }
+  },
+  "yields": {
+    "per_step": {
+      "U2": {
+        "yieldbert_raw_percent": 27.66,
+        "drfp_raw_percent": 34.34,
+        "drfp_tree_std_pp": 29.8,
+        "applicable": {
+          "yieldbert": false,
+          "drfp": false
+        },
+        "check_1_reaction_in_scope": false,
+        "check_2_condition_components_present": false,
+        "applicability_reason": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다.",
+        "reported_yield_percent": null
+      },
+      "U1": {
+        "yieldbert_raw_percent": 60.49,
+        "drfp_raw_percent": 38.63,
+        "drfp_tree_std_pp": 29.42,
+        "applicable": {
+          "yieldbert": false,
+          "drfp": false
+        },
+        "check_1_reaction_in_scope": false,
+        "check_2_condition_components_present": false,
+        "applicability_reason": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다.",
+        "reported_yield_percent": null
+      }
+    },
+    "checks": {
+      "yieldbert": {
+        "model": "Yield-BERT Buchwald-Hartwig FullCV_01 checkpoint-1730-epoch-10",
+        "training_reaction_class": "Buchwald-Hartwig coupling",
+        "in_domain_controls": [
+          {
+            "label": "A",
+            "true_percent": 73.14,
+            "predicted_percent": 83.52,
+            "abs_error_pp": 10.39
+          },
+          {
+            "label": "B",
+            "true_percent": 57.55,
+            "predicted_percent": 52.44,
+            "abs_error_pp": 5.11
+          },
+          {
+            "label": "C",
+            "true_percent": 27.05,
+            "predicted_percent": 56.7,
+            "abs_error_pp": 29.66
+          }
+        ],
+        "rank_flips": [
+          [
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "drfp_random_forest": {
+        "dataset": "AstraZeneca ELN (reymond-group/drfp, split 0)",
+        "train_plus_validation_samples": 577,
+        "test_samples": 225,
+        "fingerprint_bits": 2048,
+        "random_forest_trees": 1000,
+        "mae_pp": 20.8,
+        "r2": 0.2315,
+        "mean_baseline_mae_pp": 26.36
+      }
+    },
+    "reasons": {
+      "yieldbert": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다.",
+      "drfp": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다."
+    },
+    "ranking_permitted": false
+  },
+  "models": {},
+  "names_missing": []
+}

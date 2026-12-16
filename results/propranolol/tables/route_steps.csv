@@ -1,0 +1,3 @@
+﻿forward_step,id,reaction_class_ko,reactants,product,policy_probability,aizynth_template_label,reactant_stock
+1,U2,에피클로로히드린을 이용한 글리시딜 아릴 에터 형성,에피클로로히드린 + 1-나프톨,1-나프틸 글리시딜 에터,0.8419,0.0 Unrecognized,에피클로로히드린: 공급자 카탈로그 기록(Sigma-Aldrich 45340); 1-나프톨: ZINC
+2,U1,말단 에폭사이드의 아민 개환,이소프로필아민 + 1-나프틸 글리시딜 에터,프로프라놀롤,0.3531,0.0 Unrecognized,이소프로필아민: ZINC; 1-나프틸 글리시딜 에터: 앞 단계 생성물

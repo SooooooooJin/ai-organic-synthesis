@@ -1,0 +1,26 @@
+{
+  "compounds": {
+    "CC(C)NCC(O)COc1cccc2ccccc12": {"ko": "프로프라놀롤", "en": "propranolol"},
+    "ClCC1CO1": {"ko": "에피클로로히드린", "en": "epichlorohydrin"},
+    "Oc1cccc2ccccc12": {"ko": "1-나프톨", "en": "1-naphthol"},
+    "c1ccc2c(OCC3CO3)cccc2c1": {"ko": "1-나프틸 글리시딜 에터", "en": "1-naphthyl glycidyl ether"},
+    "CC(C)N": {"ko": "이소프로필아민", "en": "isopropylamine"},
+    "CC(C)N1CC(O)C1": {"ko": "1-이소프로필아제티딘-3-올", "en": "1-isopropylazetidin-3-ol"},
+    "CN(C)C=O": {"ko": "DMF", "en": "N,N-dimethylformamide"},
+    "O": {"ko": "물", "en": "water"},
+    "[NaH]": {"ko": "수소화나트륨", "en": "sodium hydride"},
+    "O[Na]": {"ko": "수산화나트륨", "en": "sodium hydroxide", "note": "ASKCOS가 쓰는 표기(O-Na 연결형)"},
+    "[Na+].[OH-]": {"ko": "수산화나트륨", "en": "sodium hydroxide", "note": "Parrot이 쓰는 표기(이온 분리형)"},
+    "CC(C)O": {"ko": "이소프로판올", "en": "isopropanol"},
+    "CO": {"ko": "메탄올", "en": "methanol"},
+    "CCO": {"ko": "에탄올", "en": "ethanol"},
+    "CC(C)(C)O": {"ko": "tert-뷰탄올", "en": "tert-butanol"},
+    "CC(C)=O": {"ko": "아세톤", "en": "acetone"},
+    "CCC(C)=O": {"ko": "2-뷰타논", "en": "2-butanone"},
+    "O=C([O-])[O-].[K+].[K+]": {"ko": "탄산칼륨", "en": "potassium carbonate"}
+  },
+  "reaction_classes": {
+    "glycidyl_aryl_ether_from_epichlorohydrin": "에피클로로히드린을 이용한 글리시딜 아릴 에터 형성",
+    "terminal_epoxide_amine_opening": "말단 에폭사이드의 아민 개환"
+  }
+}

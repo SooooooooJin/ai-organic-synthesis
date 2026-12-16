@@ -1,0 +1,30 @@
+{
+  "compounds": {
+    "Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1": {"ko": "이마티닙", "en": "imatinib"},
+    "Cc1ccc(N)cc1N": {"ko": "톨루엔-2,4-다이아민", "en": "toluene-2,4-diamine"},
+    "COC(=O)c1ccc(CN2CCN(C)CC2)cc1": {"ko": "메틸 4-[(4-메틸피페라진-1-일)메틸]벤조에이트", "en": "methyl 4-[(4-methylpiperazin-1-yl)methyl]benzoate"},
+    "Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1N": {"ko": "N-(3-아미노-4-메틸페닐)-4-[(4-메틸피페라진-1-일)메틸]벤즈아마이드", "en": "N-(3-amino-4-methylphenyl)-4-[(4-methylpiperazin-1-yl)methyl]benzamide"},
+    "Clc1nccc(-c2cccnc2)n1": {"ko": "2-클로로-4-(피리딘-3-일)피리미딘", "en": "2-chloro-4-(pyridin-3-yl)pyrimidine"},
+    "CO": {"ko": "메탄올", "en": "methanol"},
+    "CCO": {"ko": "에탄올", "en": "ethanol"},
+    "CC(C)O": {"ko": "이소프로판올", "en": "isopropanol"},
+    "CCCCO": {"ko": "1-뷰탄올", "en": "1-butanol"},
+    "C1CCOC1": {"ko": "테트라하이드로퓨란", "en": "tetrahydrofuran"},
+    "Cc1ccccc1": {"ko": "톨루엔", "en": "toluene"},
+    "O": {"ko": "물", "en": "water"},
+    "Cl": {"ko": "염화수소", "en": "hydrogen chloride"},
+    "C[Al](C)C": {"ko": "트라이메틸알루미늄", "en": "trimethylaluminium"},
+    "C[O-].[Na+]": {"ko": "소듐 메톡사이드", "en": "sodium methoxide"},
+    "CC(C)[Mg]Cl": {"ko": "아이소프로필마그네슘 클로라이드", "en": "isopropylmagnesium chloride"},
+    "CN(C)c1ccncc1": {"ko": "4-다이메틸아미노피리딘", "en": "4-dimethylaminopyridine"},
+    "CN(C)C=O": {"ko": "DMF", "en": "N,N-dimethylformamide"},
+    "C1COCCO1": {"ko": "1,4-다이옥세인", "en": "1,4-dioxane"},
+    "CCN(C(C)C)C(C)C": {"ko": "N,N-다이아이소프로필에틸아민", "en": "N,N-diisopropylethylamine"},
+    "Cc1ccc(S(=O)(=O)O)cc1": {"ko": "p-톨루엔설폰산", "en": "p-toluenesulfonic acid"},
+    "O=C([O-])[O-].[K+].[K+]": {"ko": "탄산칼륨", "en": "potassium carbonate"}
+  },
+  "reaction_classes": {
+    "amide_from_ester_and_amine": "에스터와 아민의 아마이드 결합",
+    "aryl_amination_with_aryl_halide": "아릴 할라이드와 아민의 C-N 결합"
+  }
+}

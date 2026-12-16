@@ -1,0 +1,46 @@
+{
+  "model": "Yield-BERT Buchwald-Hartwig FullCV_01 checkpoint-1730-epoch-10",
+  "checkpoint": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+  "training_reaction_class": "Buchwald-Hartwig coupling",
+  "train_mean_percent": 32.70961316731369,
+  "train_std_percent": 27.162499161167496,
+  "held_out_in_domain_controls": [
+    {
+      "reaction_smiles": "CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1ccc(N)cc1.Ic1ccccn1.O=S(=O)([O][Pd]1[c]2ccccc2-c2ccccc2[NH2]~1)C(F)(F)F.c1ccc(-c2ccon2)cc1>>Cc1ccc(Nc2ccccn2)cc1",
+      "true_yield_percent": 73.13874552,
+      "predicted_yield_percent": 83.52487710305218,
+      "absolute_error_percentage_points": 10.386131583052176
+    },
+    {
+      "reaction_smiles": "CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCOC(=O)c1cc(C)on1.CN(C)C(=NC(C)(C)C)N(C)C.Cc1ccc(N)cc1.Ic1ccccn1.O=S(=O)([O][Pd]1[c]2ccccc2-c2ccccc2[NH2]~1)C(F)(F)F>>Cc1ccc(Nc2ccccn2)cc1",
+      "true_yield_percent": 57.55128922,
+      "predicted_yield_percent": 52.43692035755335,
+      "absolute_error_percentage_points": 5.1143688624466535
+    },
+    {
+      "reaction_smiles": "CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1ccon1.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.Cc1ccc(N)cc1.Ic1ccccn1.O=S(=O)([O][Pd]1[c]2ccccc2-c2ccccc2[NH2]~1)C(F)(F)F>>Cc1ccc(Nc2ccccn2)cc1",
+      "true_yield_percent": 27.04583578,
+      "predicted_yield_percent": 56.70499631179091,
+      "absolute_error_percentage_points": 29.659160531790906
+    }
+  ],
+  "route_step_results": [
+    {
+      "unique_step_id": "U2",
+      "forward_reaction_smiles": "CC(=O)OC(C)=O.O=C(OCc1ccccc1)c1ccccc1O>>CC(=O)Oc1ccccc1C(=O)OCc1ccccc1",
+      "reaction_class": "unclassified",
+      "raw_model_output_percent": 30.521542313285845,
+      "applicable_as_yield_prediction": false,
+      "applicability_reason": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다."
+    },
+    {
+      "unique_step_id": "U1",
+      "forward_reaction_smiles": "CC(=O)Oc1ccccc1C(=O)OCc1ccccc1>>CC(=O)Oc1ccccc1C(=O)O",
+      "reaction_class": "unclassified",
+      "raw_model_output_percent": 22.88158753076224,
+      "applicable_as_yield_prediction": false,
+      "applicability_reason": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다."
+    }
+  ],
+  "route_ranking_permitted": false
+}

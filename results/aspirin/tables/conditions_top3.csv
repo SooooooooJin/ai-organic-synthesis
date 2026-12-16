@@ -1,0 +1,13 @@
+﻿forward_step,model,rank,components,temperature_C,score,adoption,review_flags
+1,ASKCOS,1,피리딘,18.31,0.08029,채택,
+1,ASKCOS,2,물 + 피리딘,22.61,0.03355,대안,
+1,ASKCOS,3,4-다이메틸아미노피리딘 + 피리딘,15.58,0.02907,대안,
+1,Parrot,1,solvent1: 피리딘,,-1.5015,채택,
+1,Parrot,2,"solvent1: 다이클로로메테인, reagent1: 피리딘",,-2.6178,대안,
+1,Parrot,3,"solvent1: 피리딘, reagent1: 물",,-3.1062,대안,
+2,ASKCOS,1,메탄올 + 팔라듐,13.68,0.02504,채택,
+2,ASKCOS,2,메탄올 + 수소 + 팔라듐,19.65,0.01950,대안,
+2,ASKCOS,3,수소 + 팔라듐,20.27,0.00807,대안,
+2,Parrot,1,"catalyst1: 팔라듐, solvent1: 에탄올",,-1.7601,채택,
+2,Parrot,2,"catalyst1: 팔라듐, solvent1: 메탄올",,-1.8196,대안,
+2,Parrot,3,"catalyst1: 팔라듐, solvent1: 에틸 아세테이트",,-1.8929,대안,

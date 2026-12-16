@@ -1,0 +1,13 @@
+﻿forward_step,model,rank,components,temperature_C,score,adoption,review_flags
+1,ASKCOS,1,탄산칼륨 + 1-뷰탄올,72.93,0.06070,채택,
+1,ASKCOS,2,1-뷰탄올,80.62,0.06057,대안,
+1,ASKCOS,3,클로로벤젠,115.27,0.03596,대안,
+1,Parrot,1,"solvent1: 에탄올, reagent1: 염화수소, reagent2: 탄산칼륨",,-0.8452,미채택(성분 충돌),강산과 염기가 한 후보에 있다. 서로 중화되어 둘 다 소모된다.
+1,Parrot,2,"solvent1: 클로로벤젠, reagent1: 염화수소",,-2.3033,채택,
+1,Parrot,3,"solvent1: DMF, reagent1: 염화수소, reagent2: 탄산칼륨",,-3.6402,미채택(성분 충돌),강산과 염기가 한 후보에 있다. 서로 중화되어 둘 다 소모된다.
+2,ASKCOS,1,클로로벤젠,48.97,0.07451,채택,
+2,ASKCOS,2,탄산칼륨 + 클로로벤젠,35.14,0.01300,대안,
+2,ASKCOS,3,DMF + 탄산칼륨,20.90,0.01142,대안,
+2,Parrot,1,"solvent1: 다이클로로메테인, reagent1: 수산화나트륨",,-2.7534,채택,
+2,Parrot,2,solvent1: 1-뷰탄올,,-3.3928,대안,
+2,Parrot,3,"solvent1: 1-뷰탄올, reagent1: 수산화나트륨",,-3.5524,대안,

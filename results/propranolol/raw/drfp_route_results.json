@@ -1,0 +1,25 @@
+{
+  "model": "DRFP 2048/radius-3/H-explicit + random forest",
+  "dataset_path": "data/az/az-2048-3-true.pkl.gz",
+  "route_step_results": [
+    {
+      "unique_step_id": "U2",
+      "forward_reaction_smiles": "ClCC1CO1.Oc1cccc2ccccc12>>c1ccc2c(OCC3CO3)cccc2c1",
+      "reaction_class": "glycidyl_aryl_ether_from_epichlorohydrin",
+      "raw_model_output_percent": 39.65333669191918,
+      "tree_prediction_standard_deviation_percentage_points": 32.703417927396835,
+      "applicable_as_yield_prediction": false,
+      "applicability_reason": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다."
+    },
+    {
+      "unique_step_id": "U1",
+      "forward_reaction_smiles": "CC(C)N.c1ccc2c(OCC3CO3)cccc2c1>>CC(C)NCC(O)COc1cccc2ccccc12",
+      "reaction_class": "terminal_epoxide_amine_opening",
+      "raw_model_output_percent": 31.810692601148837,
+      "tree_prediction_standard_deviation_percentage_points": 31.755672937179046,
+      "applicable_as_yield_prediction": false,
+      "applicability_reason": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다."
+    }
+  ],
+  "route_ranking_permitted": false
+}

@@ -1,0 +1,23 @@
+{
+  "compounds": {
+    "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1": {"ko": "보르티옥세틴", "en": "vortioxetine"},
+    "Nc1ccccc1S": {"ko": "2-아미노벤젠싸이올", "en": "2-aminobenzenethiol"},
+    "ClCCNCCCl": {"ko": "비스(2-클로로에틸)아민", "en": "bis(2-chloroethyl)amine"},
+    "Sc1ccccc1N1CCNCC1": {"ko": "2-(피페라진-1-일)벤젠싸이올", "en": "2-(piperazin-1-yl)benzenethiol"},
+    "Cc1ccc(N)c(C)c1": {"ko": "2,4-다이메틸아닐린", "en": "2,4-dimethylaniline"},
+    "Cc1ccc(S)c(C)c1": {"ko": "2,4-다이메틸벤젠싸이올", "en": "2,4-dimethylbenzenethiol"},
+    "Clc1ccccc1N1CCNCC1": {"ko": "1-(2-클로로페닐)피페라진", "en": "1-(2-chlorophenyl)piperazine"},
+    "CCCCO": {"ko": "1-뷰탄올", "en": "1-butanol"},
+    "CCO": {"ko": "에탄올", "en": "ethanol"},
+    "Clc1ccccc1": {"ko": "클로로벤젠", "en": "chlorobenzene"},
+    "ClCCl": {"ko": "다이클로로메테인", "en": "dichloromethane"},
+    "CN(C)C=O": {"ko": "DMF", "en": "N,N-dimethylformamide"},
+    "Cl": {"ko": "염화수소", "en": "hydrogen chloride"},
+    "O=C(O[K])O[K]": {"ko": "탄산칼륨", "en": "potassium carbonate", "note": "ASKCOS가 쓰는 표기(O-K 연결형)"},
+    "O=C([O-])[O-].[K+].[K+]": {"ko": "탄산칼륨", "en": "potassium carbonate", "note": "Parrot이 쓰는 표기(이온 분리형)"},
+    "[Na+].[OH-]": {"ko": "수산화나트륨", "en": "sodium hydroxide", "note": "Parrot이 쓰는 표기(이온 분리형)"}
+  },
+  "reaction_classes": {
+    "unclassified": "반응 유형 미확인"
+  }
+}

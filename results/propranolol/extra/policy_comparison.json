@@ -1,0 +1,22 @@
+{
+  "description": "채택 경로 단계별 확장 정책 확률. 이번 실행과 수업 예시의 비교.",
+  "source_this_run": "summary.json 의 route.steps[].policy_probability",
+  "source_example": "수업 예시 실행 결과 (extra/report_notes.md 에 기록)",
+  "setting_this_run": "USPTO 정책만 사용",
+  "setting_example": "USPTO 0.8 + 수업 RDKit 템플릿 0.2 혼합 정책",
+  "note": "단계 반응 SMILES 는 예시와 같다. 차이의 원인은 확인하지 않았다. 정책 확률은 수율이 아니다.",
+  "steps": [
+    {
+      "forward_step": 1,
+      "reaction_class_ko": "에피클로로히드린을 이용한 글리시딜 아릴 에터 형성",
+      "this_run": 0.8419,
+      "example": 0.8881
+    },
+    {
+      "forward_step": 2,
+      "reaction_class_ko": "말단 에폭사이드의 아민 개환",
+      "this_run": 0.3531,
+      "example": 0.2254
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "target": {
+    "name": "propranolol",
+    "name_ko": "프로프라놀롤",
+    "smiles": "CC(C)NCC(O)COc1cccc2ccccc12"
+  },
+  "route": {
+    "target_smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+    "target_in_original_stock": false,
+    "search": {
+      "aizynthfinder_version": "4.4.1",
+      "policy": "uspto",
+      "iterations": 300,
+      "time_limit_s": 60,
+      "max_transforms": 5,
+      "seed": 42,
+      "routes_generated": 294,
+      "routes_solved": 75,
+      "routes_exported": 11,
+      "stock_solved_multistep_routes": 9,
+      "stock_sources": [
+        "zinc",
+        "documented_catalog"
+      ],
+      "catalog_entries": 1
+    },
+    "plain_run": {
+      "policy": "uspto",
+      "stock": "zinc",
+      "iterations": 180,
+      "time_limit_s": 30,
+      "top_score": 0.9976,
+      "top_route_steps": 1,
+      "top_route_precursors": [
+        {
+          "smiles": "CC(C)N1CC(O)C1",
+          "name_ko": "1-이소프로필아제티딘-3-올"
+        },
+        {
+          "smiles": "Oc1cccc2ccccc12",
+          "name_ko": "1-나프톨"
+        }
+      ],
+      "multistep_solved_routes": 7
+    },
+    "steps": [
+      {
+        "forward_step": 1,
+        "id": "U2",
+        "reaction_smiles": "ClCC1CO1.Oc1cccc2ccccc12>>c1ccc2c(OCC3CO3)cccc2c1",
+        "reaction_class": "glycidyl_aryl_ether_from_epichlorohydrin",
+        "reaction_class_ko": "에피클로로히드린을 이용한 글리시딜 아릴 에터 형성",
+        "reactants": [
+          {
+            "smiles": "ClCC1CO1",
+            "name_ko": "에피클로로히드린",
+            "stock": "공급자 카탈로그 기록(Sigma-Aldrich 45340)"
+          },
+          {
+            "smiles": "Oc1cccc2ccccc12",
+            "name_ko": "1-나프톨",
+            "stock": "ZINC"
+          }
+        ],
+        "products": [
+          {
+            "smiles": "c1ccc2c(OCC3CO3)cccc2c1",
+            "name_ko": "1-나프틸 글리시딜 에터"
+          }
+        ],
+        "policy_name": "uspto",
+        "policy_probability": 0.8419,
+        "template_label": "0.0 Unrecognized"
+      },
+      {
+        "forward_step": 2,
+        "id": "U1",
+        "reaction_smiles": "CC(C)N.c1ccc2c(OCC3CO3)cccc2c1>>CC(C)NCC(O)COc1cccc2ccccc12",
+        "reaction_class": "terminal_epoxide_amine_opening",
+        "reaction_class_ko": "말단 에폭사이드의 아민 개환",
+        "reactants": [
+          {
+            "smiles": "CC(C)N",
+            "name_ko": "이소프로필아민",
+            "stock": "ZINC"
+          },
+          {
+            "smiles": "c1ccc2c(OCC3CO3)cccc2c1",
+            "name_ko": "1-나프틸 글리시딜 에터",
+            "stock": "앞 단계 생성물"
+          }
+        ],
+        "products": [
+          {
+            "smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+            "name_ko": "프로프라놀롤"
+          }
+        ],
+        "policy_name": "uspto",
+        "policy_probability": 0.3531,
+        "template_label": "0.0 Unrecognized"
+      }
+    ]
+  },
+  "conditions": {
+    "U2": {
+      "askcos": [
+        {
+          "rank": 1,
+          "components": [
+            {
+              "smiles": "CN(C)C=O",
+              "name_ko": "DMF"
+            },
+            {
+              "smiles": "O",
+              "name_ko": "물"
+            },
+            {
+              "smiles": "[NaH]",
+              "name_ko": "수소화나트륨"
+            }
+          ],
+          "temperature_K": 290.55,
+          "temperature_C": 17.4,
+          "score": 0.01203,
+          "review_flags": [
+            "수소화물과 물·알코올이 한 후보에 있다. 수소화물이 양성자와 반응해 H2를 내며 소모된다."
+          ],
+          "adoption": "미채택(성분 충돌)"
+        },
+        {
+          "rank": 2,
+          "components": [
+            {
+              "smiles": "CN(C)C=O",
+              "name_ko": "DMF"
+            },
+            {
+              "smiles": "[NaH]",
+              "name_ko": "수소화나트륨"
+            }
+          ],
+          "temperature_K": 291.28,
+          "temperature_C": 18.13,
+          "score": 0.01162,
+          "review_flags": [],
+          "adoption": "채택"
+        },
+        {
+          "rank": 3,
+          "components": [
+            {
+              "smiles": "O",
+              "name_ko": "물"
+            },
+            {
+              "smiles": "O[Na]",
+              "name_ko": "수산화나트륨"
+            }
+          ],
+          "temperature_K": 312.07,
+          "temperature_C": 38.92,
+          "score": 0.0093,
+          "review_flags": [],
+          "adoption": "대안"
+        }
+      ],
+      "parrot": [
+        {
+          "rank": 1,
+          "slots": {
+            "solvent1": {
+              "smiles": "O",
+              "name_ko": "물"
+            },
+            "reagent1": {
+              "smiles": "[Na+].[OH-]",
+              "name_ko": "수산화나트륨"
+            }
+          },
+          "score": -1.5778,
+          "review_flags": [],
+          "adoption": "채택"
+        },
+        {
+          "rank": 2,
+          "slots": {
+            "solvent1": {
+              "smiles": "CC(C)=O",
+              "name_ko": "아세톤"
+            },
+            "reagent1": {
+              "smiles": "O=C([O-])[O-].[K+].[K+]",
+              "name_ko": "탄산칼륨"
+            }
+          },
+          "score": -2.1181,
+          "review_flags": [],
+          "adoption": "대안"
+        },
+        {
+          "rank": 3,
+          "slots": {
+            "solvent1": {
+              "smiles": "CCC(C)=O",
+              "name_ko": "2-뷰타논"
+            },
+            "reagent1": {
+              "smiles": "O=C([O-])[O-].[K+].[K+]",
+              "name_ko": "탄산칼륨"
+            }
+          },
+          "score": -2.4582,
+          "review_flags": [],
+          "adoption": "대안"
+        }
+      ],
+      "top1_common_components": [
+        "물"
+      ]
+    },
+    "U1": {
+      "askcos": [
+        {
+          "rank": 1,
+          "components": [
+            {
+              "smiles": "CC(C)O",
+              "name_ko": "이소프로판올"
+            }
+          ],
+          "temperature_K": 329.61,
+          "temperature_C": 56.46,
+          "score": 0.18382,
+          "review_flags": [],
+          "adoption": "채택"
+        },
+        {
+          "rank": 2,
+          "components": [
+            {
+              "smiles": "CO",
+              "name_ko": "메탄올"
+            }
+          ],
+          "temperature_K": 318.88,
+          "temperature_C": 45.73,
+          "score": 0.17717,
+          "review_flags": [],
+          "adoption": "대안"
+        },
+        {
+          "rank": 3,
+          "components": [
+            {
+              "smiles": "CCO",
+              "name_ko": "에탄올"
+            }
+          ],
+          "temperature_K": 329.9,
+          "temperature_C": 56.75,
+          "score": 0.09079,
+          "review_flags": [],
+          "adoption": "대안"
+        }
+      ],
+      "parrot": [
+        {
+          "rank": 1,
+          "slots": {
+            "solvent1": {
+              "smiles": "CC(C)O",
+              "name_ko": "이소프로판올"
+            }
+          },
+          "score": -0.7258,
+          "review_flags": [],
+          "adoption": "채택"
+        },
+        {
+          "rank": 2,
+          "slots": {
+            "solvent1": {
+              "smiles": "CO",
+              "name_ko": "메탄올"
+            }
+          },
+          "score": -1.666,
+          "review_flags": [],
+          "adoption": "대안"
+        },
+        {
+          "rank": 3,
+          "slots": {
+            "solvent1": {
+              "smiles": "CC(C)(C)O",
+              "name_ko": "tert-뷰탄올"
+            }
+          },
+          "score": -2.5224,
+          "review_flags": [],
+          "adoption": "대안"
+        }
+      ],
+      "top1_common_components": [
+        "이소프로판올"
+      ]
+    }
+  },
+  "yields": {
+    "per_step": {
+      "U2": {
+        "yieldbert_raw_percent": 12.36,
+        "drfp_raw_percent": 39.65,
+        "drfp_tree_std_pp": 32.7,
+        "applicable": {
+          "yieldbert": false,
+          "drfp": false
+        },
+        "check_1_reaction_in_scope": false,
+        "check_2_condition_components_present": false,
+        "applicability_reason": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다.",
+        "reported_yield_percent": null
+      },
+      "U1": {
+        "yieldbert_raw_percent": 25.03,
+        "drfp_raw_percent": 31.81,
+        "drfp_tree_std_pp": 31.76,
+        "applicable": {
+          "yieldbert": false,
+          "drfp": false
+        },
+        "check_1_reaction_in_scope": false,
+        "check_2_condition_components_present": false,
+        "applicability_reason": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다.",
+        "reported_yield_percent": null
+      }
+    },
+    "checks": {
+      "yieldbert": {
+        "model": "Yield-BERT Buchwald-Hartwig FullCV_01 checkpoint-1730-epoch-10",
+        "training_reaction_class": "Buchwald-Hartwig coupling",
+        "in_domain_controls": [
+          {
+            "label": "A",
+            "true_percent": 73.14,
+            "predicted_percent": 83.52,
+            "abs_error_pp": 10.39
+          },
+          {
+            "label": "B",
+            "true_percent": 57.55,
+            "predicted_percent": 52.44,
+            "abs_error_pp": 5.11
+          },
+          {
+            "label": "C",
+            "true_percent": 27.05,
+            "predicted_percent": 56.7,
+            "abs_error_pp": 29.66
+          }
+        ],
+        "rank_flips": [
+          [
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "drfp_random_forest": {
+        "dataset": "AstraZeneca ELN (reymond-group/drfp, split 0)",
+        "train_plus_validation_samples": 577,
+        "test_samples": 225,
+        "fingerprint_bits": 2048,
+        "random_forest_trees": 1000,
+        "mae_pp": 20.8,
+        "r2": 0.2315,
+        "mean_baseline_mae_pp": 26.36
+      }
+    },
+    "reasons": {
+      "yieldbert": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다.",
+      "drfp": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다."
+    },
+    "ranking_permitted": false
+  },
+  "models": {
+    "aizynthfinder": {
+      "role": "합성 경로",
+      "repository": "https://github.com/MolecularAI/aizynthfinder",
+      "version": "4.4.1",
+      "model": "uspto (Zenodo 공개 모델)",
+      "stock": "zinc + documented_catalog",
+      "executed": true
+    },
+    "synthex": {
+      "role": "합성 경로",
+      "repository": "https://github.com/schwallergroup/synthex/tree/submission",
+      "commit": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd",
+      "reason": "실행하지 않음",
+      "executed": false
+    },
+    "askcos_context_recommender": {
+      "role": "합성 조건",
+      "repository": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+      "commit": "d3422bf7681d6dd62abec214ac2ddbb319d6031f",
+      "model": "v2 FP",
+      "endpoint": "POST /api/v2/condition/FP",
+      "environment": "conda, Python 3.8.17, tensorflow-cpu 2.7.4, rdkit 2020.09.5 (Docker 미사용)",
+      "executed": true
+    },
+    "parrot": {
+      "role": "합성 조건",
+      "repository": "https://github.com/wangxr0526/Parrot",
+      "commit": "0fb2325567e21011589641544e32427c8244e2a9",
+      "config": "configs/config_inference_use_uspto.yaml",
+      "predicts_temperature": false,
+      "executed": true
+    },
+    "yield_bert": {
+      "role": "산출율",
+      "repository": "https://github.com/rxn4chemistry/rxn_yields",
+      "commit": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+      "checkpoint": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+      "training_reaction_class": "Buchwald-Hartwig coupling",
+      "executed": true
+    },
+    "drfp": {
+      "role": "산출율",
+      "repository": "https://github.com/reymond-group/drfp",
+      "version": "0.3.7",
+      "regressor": "random forest",
+      "executed": true
+    },
+    "report_writer": {
+      "role": "보고서 작성",
+      "model": "solar-pro4 (Solar Pro 4)",
+      "harness": "OpenCode",
+      "reasoning_effort": "max",
+      "request_max_tokens": 32000,
+      "context_limit": 524288,
+      "output_limit": 131072,
+      "note": "reasoning_effort 를 비우면 추론이 꺼진다. request_max_tokens 는 OpenCode 가 고정해 보내는 값이며 추론 토큰이 이 한도를 답변과 나눠 쓴다.",
+      "executed": true
+    }
+  },
+  "names_missing": []
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "forward_step": 1,
+    "unique_reaction_id": "U2",
+    "forward_reaction_smiles": "Nc1ccccc1S.ClCCNCCCl>>Sc1ccccc1N1CCNCC1",
+    "supported_reaction_class": "unclassified",
+    "retrosynthetic_depth": 2
+  },
+  {
+    "forward_step": 2,
+    "unique_reaction_id": "U1",
+    "forward_reaction_smiles": "Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "supported_reaction_class": "unclassified",
+    "retrosynthetic_depth": 1
+  }
+]

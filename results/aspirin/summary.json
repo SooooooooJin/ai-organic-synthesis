@@ -1,0 +1,398 @@
+{
+  "target": {
+    "name": "aspirin",
+    "name_ko": "아스피린",
+    "smiles": "CC(=O)Oc1ccccc1C(=O)O"
+  },
+  "route": {
+    "target_smiles": "CC(=O)Oc1ccccc1C(=O)O",
+    "target_in_original_stock": true,
+    "search": {
+      "aizynthfinder_version": "4.4.1",
+      "policy": "uspto",
+      "iterations": 300,
+      "time_limit_s": 90,
+      "max_transforms": 5,
+      "seed": 42,
+      "routes_generated": 95,
+      "routes_solved": 43,
+      "routes_exported": 13,
+      "stock_solved_multistep_routes": 9,
+      "stock_sources": [
+        "zinc"
+      ],
+      "catalog_entries": 0
+    },
+    "plain_run": {
+      "policy": "uspto",
+      "stock": "zinc",
+      "iterations": 180,
+      "time_limit_s": 30,
+      "top_score": 0.9976,
+      "top_route_steps": 1,
+      "top_route_precursors": [
+        {
+          "smiles": "CC(=O)OC(C)=O",
+          "name_ko": "아세트산 무수물"
+        },
+        {
+          "smiles": "O=C(O)c1ccccc1O",
+          "name_ko": "살리실산"
+        }
+      ],
+      "multistep_solved_routes": 9
+    },
+    "steps": [
+      {
+        "forward_step": 1,
+        "id": "U2",
+        "reaction_smiles": "CC(=O)OC(C)=O.O=C(OCc1ccccc1)c1ccccc1O>>CC(=O)Oc1ccccc1C(=O)OCc1ccccc1",
+        "reaction_class": "unclassified",
+        "reaction_class_ko": "반응 유형 미확인",
+        "reactants": [
+          {
+            "smiles": "CC(=O)OC(C)=O",
+            "name_ko": "아세트산 무수물",
+            "stock": "ZINC"
+          },
+          {
+            "smiles": "O=C(OCc1ccccc1)c1ccccc1O",
+            "name_ko": "벤질 살리실레이트",
+            "stock": "ZINC"
+          }
+        ],
+        "products": [
+          {
+            "smiles": "CC(=O)Oc1ccccc1C(=O)OCc1ccccc1",
+            "name_ko": "벤질 2-(아세틸옥시)벤조에이트"
+          }
+        ],
+        "policy_name": "uspto",
+        "policy_probability": 0.0228,
+        "template_label": "0.0 Unrecognized"
+      },
+      {
+        "forward_step": 2,
+        "id": "U1",
+        "reaction_smiles": "CC(=O)Oc1ccccc1C(=O)OCc1ccccc1>>CC(=O)Oc1ccccc1C(=O)O",
+        "reaction_class": "unclassified",
+        "reaction_class_ko": "반응 유형 미확인",
+        "reactants": [
+          {
+            "smiles": "CC(=O)Oc1ccccc1C(=O)OCc1ccccc1",
+            "name_ko": "벤질 2-(아세틸옥시)벤조에이트",
+            "stock": "앞 단계 생성물"
+          }
+        ],
+        "products": [
+          {
+            "smiles": "CC(=O)Oc1ccccc1C(=O)O",
+            "name_ko": "아스피린"
+          }
+        ],
+        "policy_name": "uspto",
+        "policy_probability": 0.0114,
+        "template_label": "0.0 Unrecognized"
+      }
+    ]
+  },
+  "conditions": {
+    "U2": {
+      "askcos": [
+        {
+          "rank": 1,
+          "components": [
+            {
+              "smiles": "c1ccncc1",
+              "name_ko": "피리딘"
+            }
+          ],
+          "temperature_K": 291.46,
+          "temperature_C": 18.31,
+          "score": 0.08029,
+          "review_flags": [],
+          "adoption": "채택"
+        },
+        {
+          "rank": 2,
+          "components": [
+            {
+              "smiles": "O",
+              "name_ko": "물"
+            },
+            {
+              "smiles": "c1ccncc1",
+              "name_ko": "피리딘"
+            }
+          ],
+          "temperature_K": 295.76,
+          "temperature_C": 22.61,
+          "score": 0.03355,
+          "review_flags": [],
+          "adoption": "대안"
+        },
+        {
+          "rank": 3,
+          "components": [
+            {
+              "smiles": "CN(C)c1ccncc1",
+              "name_ko": "4-다이메틸아미노피리딘"
+            },
+            {
+              "smiles": "c1ccncc1",
+              "name_ko": "피리딘"
+            }
+          ],
+          "temperature_K": 288.73,
+          "temperature_C": 15.58,
+          "score": 0.02907,
+          "review_flags": [],
+          "adoption": "대안"
+        }
+      ],
+      "parrot": [
+        {
+          "rank": 1,
+          "slots": {
+            "solvent1": {
+              "smiles": "c1ccncc1",
+              "name_ko": "피리딘"
+            }
+          },
+          "score": -1.5015,
+          "review_flags": [],
+          "adoption": "채택"
+        },
+        {
+          "rank": 2,
+          "slots": {
+            "solvent1": {
+              "smiles": "ClCCl",
+              "name_ko": "다이클로로메테인"
+            },
+            "reagent1": {
+              "smiles": "c1ccncc1",
+              "name_ko": "피리딘"
+            }
+          },
+          "score": -2.6178,
+          "review_flags": [],
+          "adoption": "대안"
+        },
+        {
+          "rank": 3,
+          "slots": {
+            "solvent1": {
+              "smiles": "c1ccncc1",
+              "name_ko": "피리딘"
+            },
+            "reagent1": {
+              "smiles": "O",
+              "name_ko": "물"
+            }
+          },
+          "score": -3.1062,
+          "review_flags": [],
+          "adoption": "대안"
+        }
+      ],
+      "top1_common_components": [
+        "피리딘"
+      ]
+    },
+    "U1": {
+      "askcos": [
+        {
+          "rank": 1,
+          "components": [
+            {
+              "smiles": "CO",
+              "name_ko": "메탄올"
+            },
+            {
+              "smiles": "[Pd]",
+              "name_ko": "팔라듐"
+            }
+          ],
+          "temperature_K": 286.83,
+          "temperature_C": 13.68,
+          "score": 0.02504,
+          "review_flags": [],
+          "adoption": "채택"
+        },
+        {
+          "rank": 2,
+          "components": [
+            {
+              "smiles": "CO",
+              "name_ko": "메탄올"
+            },
+            {
+              "smiles": "[H][H]",
+              "name_ko": "수소"
+            },
+            {
+              "smiles": "[Pd]",
+              "name_ko": "팔라듐"
+            }
+          ],
+          "temperature_K": 292.8,
+          "temperature_C": 19.65,
+          "score": 0.0195,
+          "review_flags": [],
+          "adoption": "대안"
+        },
+        {
+          "rank": 3,
+          "components": [
+            {
+              "smiles": "[H][H]",
+              "name_ko": "수소"
+            },
+            {
+              "smiles": "[Pd]",
+              "name_ko": "팔라듐"
+            }
+          ],
+          "temperature_K": 293.42,
+          "temperature_C": 20.27,
+          "score": 0.00807,
+          "review_flags": [],
+          "adoption": "대안"
+        }
+      ],
+      "parrot": [
+        {
+          "rank": 1,
+          "slots": {
+            "catalyst1": {
+              "smiles": "[Pd]",
+              "name_ko": "팔라듐"
+            },
+            "solvent1": {
+              "smiles": "CCO",
+              "name_ko": "에탄올"
+            }
+          },
+          "score": -1.7601,
+          "review_flags": [],
+          "adoption": "채택"
+        },
+        {
+          "rank": 2,
+          "slots": {
+            "catalyst1": {
+              "smiles": "[Pd]",
+              "name_ko": "팔라듐"
+            },
+            "solvent1": {
+              "smiles": "CO",
+              "name_ko": "메탄올"
+            }
+          },
+          "score": -1.8196,
+          "review_flags": [],
+          "adoption": "대안"
+        },
+        {
+          "rank": 3,
+          "slots": {
+            "catalyst1": {
+              "smiles": "[Pd]",
+              "name_ko": "팔라듐"
+            },
+            "solvent1": {
+              "smiles": "CCOC(C)=O",
+              "name_ko": "에틸 아세테이트"
+            }
+          },
+          "score": -1.8929,
+          "review_flags": [],
+          "adoption": "대안"
+        }
+      ],
+      "top1_common_components": [
+        "팔라듐"
+      ]
+    }
+  },
+  "yields": {
+    "per_step": {
+      "U2": {
+        "yieldbert_raw_percent": 30.52,
+        "drfp_raw_percent": 31.64,
+        "drfp_tree_std_pp": 30.09,
+        "applicable": {
+          "yieldbert": false,
+          "drfp": false
+        },
+        "check_1_reaction_in_scope": false,
+        "check_2_condition_components_present": false,
+        "applicability_reason": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다.",
+        "reported_yield_percent": null
+      },
+      "U1": {
+        "yieldbert_raw_percent": 22.88,
+        "drfp_raw_percent": 49.4,
+        "drfp_tree_std_pp": 31.48,
+        "applicable": {
+          "yieldbert": false,
+          "drfp": false
+        },
+        "check_1_reaction_in_scope": false,
+        "check_2_condition_components_present": false,
+        "applicability_reason": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다.",
+        "reported_yield_percent": null
+      }
+    },
+    "checks": {
+      "yieldbert": {
+        "model": "Yield-BERT Buchwald-Hartwig FullCV_01 checkpoint-1730-epoch-10",
+        "training_reaction_class": "Buchwald-Hartwig coupling",
+        "in_domain_controls": [
+          {
+            "label": "A",
+            "true_percent": 73.14,
+            "predicted_percent": 83.52,
+            "abs_error_pp": 10.39
+          },
+          {
+            "label": "B",
+            "true_percent": 57.55,
+            "predicted_percent": 52.44,
+            "abs_error_pp": 5.11
+          },
+          {
+            "label": "C",
+            "true_percent": 27.05,
+            "predicted_percent": 56.7,
+            "abs_error_pp": 29.66
+          }
+        ],
+        "rank_flips": [
+          [
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "drfp_random_forest": {
+        "dataset": "AstraZeneca ELN (reymond-group/drfp, split 0)",
+        "train_plus_validation_samples": 577,
+        "test_samples": 225,
+        "fingerprint_bits": 2048,
+        "random_forest_trees": 1000,
+        "mae_pp": 20.8,
+        "r2": 0.2315,
+        "mean_baseline_mae_pp": 26.36
+      }
+    },
+    "reasons": {
+      "yieldbert": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다.",
+      "drfp": "반응 유형이 학습 범위(아릴 할라이드와 아민의 C-N 커플링) 밖이다."
+    },
+    "ranking_permitted": false
+  },
+  "models": {},
+  "names_missing": []
+}

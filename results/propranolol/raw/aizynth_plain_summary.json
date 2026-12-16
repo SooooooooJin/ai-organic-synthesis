@@ -1,0 +1,50 @@
+{
+  "target_smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+  "target_in_selected_stock_before_search": false,
+  "selected_stock": "zinc",
+  "selected_expansion_policy": "uspto",
+  "aizynthfinder_version": "4.4.1",
+  "limits": {
+    "iteration_limit": 180,
+    "time_limit_seconds": 30,
+    "max_transforms": 5
+  },
+  "elapsed_seconds": 27.223,
+  "statistics": {
+    "target": "CC(C)NCC(O)COc1cccc2ccccc12",
+    "search_time": 27.196341276168823,
+    "first_solution_time": 2.572782039642334,
+    "first_solution_iteration": 1,
+    "number_of_nodes": 596,
+    "max_transforms": 5,
+    "max_children": 19,
+    "number_of_routes": 185,
+    "number_of_solved_routes": 55,
+    "top_score": 0.9976287063411217,
+    "is_solved": true,
+    "number_of_steps": 1,
+    "number_of_precursors": 2,
+    "number_of_precursors_in_stock": 2,
+    "precursors_in_stock": "CC(C)N1CC(O)C1, Oc1cccc2ccccc12",
+    "precursors_not_in_stock": "",
+    "precursors_availability": "zinc;zinc",
+    "policy_used_counts": {
+      "uspto": 595
+    },
+    "profiling": {
+      "expansion_calls": 451,
+      "reactants_generations": 3395,
+      "iterations": 180
+    }
+  },
+  "route_count_exported": 8,
+  "multistep_solved_route_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ]
+}

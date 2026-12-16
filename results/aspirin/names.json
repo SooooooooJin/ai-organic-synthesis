@@ -1,0 +1,21 @@
+{
+  "compounds": {
+    "CC(=O)Oc1ccccc1C(=O)O": {"ko": "아스피린", "en": "aspirin"},
+    "O=C(O)c1ccccc1O": {"ko": "살리실산", "en": "salicylic acid"},
+    "CC(=O)OC(C)=O": {"ko": "아세트산 무수물", "en": "acetic anhydride"},
+    "O=C(OCc1ccccc1)c1ccccc1O": {"ko": "벤질 살리실레이트", "en": "benzyl salicylate"},
+    "CC(=O)Oc1ccccc1C(=O)OCc1ccccc1": {"ko": "벤질 2-(아세틸옥시)벤조에이트", "en": "benzyl 2-(acetyloxy)benzoate"},
+    "c1ccncc1": {"ko": "피리딘", "en": "pyridine"},
+    "CN(C)c1ccncc1": {"ko": "4-다이메틸아미노피리딘", "en": "4-dimethylaminopyridine"},
+    "ClCCl": {"ko": "다이클로로메테인", "en": "dichloromethane"},
+    "CO": {"ko": "메탄올", "en": "methanol"},
+    "CCO": {"ko": "에탄올", "en": "ethanol"},
+    "CCOC(C)=O": {"ko": "에틸 아세테이트", "en": "ethyl acetate"},
+    "O": {"ko": "물", "en": "water"},
+    "[H][H]": {"ko": "수소", "en": "hydrogen"},
+    "[Pd]": {"ko": "팔라듐", "en": "palladium"}
+  },
+  "reaction_classes": {
+    "unclassified": "반응 유형 미확인"
+  }
+}

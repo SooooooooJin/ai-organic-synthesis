@@ -1,0 +1,34 @@
+--- a/src/synthex/artifacts.py
++++ b/src/synthex/artifacts.py
+@@ -171,12 +171,12 @@
+         return self.root / "manifest.json"
+ 
+     def load_manifest(self) -> RunManifest:
+-        return RunManifest.model_validate_json(self.manifest_path.read_text())
++        return RunManifest.model_validate_json(self.manifest_path.read_text(encoding="utf-8"))
+ 
+     def save_manifest(self, manifest: RunManifest) -> None:
+         manifest.updated_at = now_utc()
+         temporary = self.root / ".manifest.json.tmp"
+-        temporary.write_text(manifest.model_dump_json(indent=2) + "\n")
++        temporary.write_bytes((manifest.model_dump_json(indent=2) + "\n").encode("utf-8"))
+         temporary.replace(self.manifest_path)
+ 
+     def write_checkpoint(
+@@ -193,14 +193,14 @@
+                     f"immutable checkpoint {filename} already exists with different content"
+                 )
+         else:
+-            path.write_text(text)
++            path.write_bytes(text.encode("utf-8"))
+         return ArtifactReference(path=filename, sha256=digest, parent_sha256=parent_sha256)
+ 
+     def read_checkpoint(self, reference: ArtifactReference) -> Any:
+         path = self.root / reference.path
+         if digest_file(path) != reference.sha256:
+             raise ValueError(f"checkpoint digest mismatch: {reference.path}")
+-        return json.loads(path.read_text())
++        return json.loads(path.read_text(encoding="utf-8"))
+ 
+     def validate(self) -> RunManifest:
+         manifest = self.load_manifest()

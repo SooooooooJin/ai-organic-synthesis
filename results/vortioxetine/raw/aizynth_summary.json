@@ -1,0 +1,52 @@
+{
+  "label": "vortioxetine",
+  "target_smiles": "Cc1ccc(Sc2ccccc2N3CCNCC3)c(C)c1",
+  "target_in_original_stock": false,
+  "policy": "uspto",
+  "aizynthfinder_version": "4.4.1",
+  "rdkit_version": "2023.09.6",
+  "search_limits": {
+    "iterations": 300,
+    "seconds": 90,
+    "max_transforms": 5,
+    "seed": 42
+  },
+  "elapsed_seconds": 32.037,
+  "statistics": {
+    "target": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "search_time": 31.975444316864014,
+    "first_solution_time": 2.0340304374694824,
+    "first_solution_iteration": 1,
+    "number_of_nodes": 846,
+    "max_transforms": 5,
+    "max_children": 40,
+    "number_of_routes": 453,
+    "number_of_solved_routes": 217,
+    "top_score": 0.9976287063411217,
+    "is_solved": true,
+    "number_of_steps": 1,
+    "number_of_precursors": 2,
+    "number_of_precursors_in_stock": 2,
+    "precursors_in_stock": "Cc1ccc(S)c(C)c1, Clc1ccccc1N1CCNCC1",
+    "precursors_not_in_stock": "",
+    "precursors_availability": "zinc;zinc",
+    "policy_used_counts": {
+      "uspto": 845
+    },
+    "profiling": {
+      "expansion_calls": 434,
+      "reactants_generations": 2929,
+      "iterations": 300
+    }
+  },
+  "route_count": 25,
+  "stock_solved_multistep_route_count": 21,
+  "selected_route_index": 4,
+  "selection_minimum_steps": 2,
+  "selected_stock_sources": [
+    "zinc"
+  ],
+  "catalog_entry_count": 0,
+  "target_in_selected_stock_before_search": false,
+  "config_sha256": "715cc1dee0d64a069f2a04382ca8b526d4f895775cda13a71e6fcc12339644b1"
+}

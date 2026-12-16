@@ -1,0 +1,39 @@
+# API 키, 환경변수 파일
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+auth.json
+secrets*
+
+# 파이썬
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.ipynb_checkpoints/
+
+# 실행 로그 (개인 폴더 경로가 들어 있음)
+*.log
+
+# 모델 가중치, 대용량 데이터 (README의 주소에서 따로 받음)
+*.onnx
+*.hdf5
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+aizynth_data/
+
+# 에이전트, 편집기, 운영체제가 만드는 파일
+.omc/
+.claude/
+.opencode/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

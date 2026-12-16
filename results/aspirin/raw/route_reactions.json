@@ -1,0 +1,16 @@
+[
+  {
+    "forward_step": 1,
+    "unique_reaction_id": "U2",
+    "forward_reaction_smiles": "CC(=O)OC(C)=O.O=C(OCc1ccccc1)c1ccccc1O>>CC(=O)Oc1ccccc1C(=O)OCc1ccccc1",
+    "supported_reaction_class": "unclassified",
+    "retrosynthetic_depth": 2
+  },
+  {
+    "forward_step": 2,
+    "unique_reaction_id": "U1",
+    "forward_reaction_smiles": "CC(=O)Oc1ccccc1C(=O)OCc1ccccc1>>CC(=O)Oc1ccccc1C(=O)O",
+    "supported_reaction_class": "unclassified",
+    "retrosynthetic_depth": 1
+  }
+]

@@ -1,0 +1,13 @@
+﻿forward_step,model,rank,components,temperature_C,score,adoption,review_flags
+1,ASKCOS,1,메탄올,47.96,0.03630,채택,
+1,ASKCOS,2,테트라하이드로퓨란,38.11,0.03312,대안,
+1,ASKCOS,3,메탄올 + 테트라하이드로퓨란,31.41,0.01684,대안,
+1,Parrot,1,"solvent1: 톨루엔, reagent1: 트라이메틸알루미늄",,-0.8668,채택,
+1,Parrot,2,solvent1: 메탄올,,-2.92,대안,
+1,Parrot,3,"solvent1: 메탄올, reagent1: 소듐 메톡사이드",,-3.3073,대안,
+2,ASKCOS,1,이소프로판올,80.01,0.14149,채택,
+2,ASKCOS,2,1-뷰탄올,98.27,0.11506,대안,
+2,ASKCOS,3,염화수소 + 이소프로판올,80.04,0.02877,대안,
+2,Parrot,1,"solvent1: DMF, reagent1: N,N-다이아이소프로필에틸아민",,-2.7801,채택,
+2,Parrot,2,"solvent1: 1,4-다이옥세인, reagent1: p-톨루엔설폰산, reagent2: 물",,-3.0747,대안,
+2,Parrot,3,"solvent1: DMF, reagent1: 탄산칼륨",,-3.5809,대안,

@@ -1,0 +1,6 @@
+{
+  "name": "propranolol",
+  "name_ko": "프로프라놀롤",
+  "smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+  "selection_reason": "수업에서 경로 예측을 함께 따라가 본 물질이다. 이미 확인된 2단계 경로가 있어서, 이 프로젝트의 파이프라인이 수업 예시와 같은 판정을 내는지 대조하는 기준으로 쓰기에 적합하다."
+}

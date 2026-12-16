@@ -1,0 +1,6 @@
+{
+  "name": "vortioxetine",
+  "name_ko": "보르티옥세틴",
+  "smiles": "Cc1ccc(Sc2ccccc2N3CCNCC3)c(C)c1",
+  "selection_reason": "항우울제이면서 황을 포함한 다이아릴 싸이오에터 구조라 앞의 두 물질과 결합 양식이 달라 흥미로웠다. 같은 skill에 다른 성격의 입력을 넣었을 때도 동작하는지 확인하는 사례로 넣었다."
+}

@@ -1,0 +1,53 @@
+{
+  "label": "propranolol",
+  "target_smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+  "target_in_original_stock": false,
+  "policy": "uspto",
+  "aizynthfinder_version": "4.4.1",
+  "rdkit_version": "2023.09.6",
+  "search_limits": {
+    "iterations": 300,
+    "seconds": 60,
+    "max_transforms": 5,
+    "seed": 42
+  },
+  "elapsed_seconds": 45.57,
+  "statistics": {
+    "target": "CC(C)NCC(O)COc1cccc2ccccc12",
+    "search_time": 45.47604537010193,
+    "first_solution_time": 0.07004165649414062,
+    "first_solution_iteration": 1,
+    "number_of_nodes": 848,
+    "max_transforms": 5,
+    "max_children": 20,
+    "number_of_routes": 294,
+    "number_of_solved_routes": 75,
+    "top_score": 0.9976287063411217,
+    "is_solved": true,
+    "number_of_steps": 1,
+    "number_of_precursors": 2,
+    "number_of_precursors_in_stock": 2,
+    "precursors_in_stock": "CC(C)N1CC(O)C1, Oc1cccc2ccccc12",
+    "precursors_not_in_stock": "",
+    "precursors_availability": "zinc;zinc",
+    "policy_used_counts": {
+      "uspto": 847
+    },
+    "profiling": {
+      "expansion_calls": 632,
+      "reactants_generations": 6567,
+      "iterations": 300
+    }
+  },
+  "route_count": 11,
+  "stock_solved_multistep_route_count": 9,
+  "selected_route_index": 2,
+  "selection_minimum_steps": 2,
+  "selected_stock_sources": [
+    "zinc",
+    "documented_catalog"
+  ],
+  "catalog_entry_count": 1,
+  "target_in_selected_stock_before_search": false,
+  "config_sha256": "715cc1dee0d64a069f2a04382ca8b526d4f895775cda13a71e6fcc12339644b1"
+}

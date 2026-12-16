@@ -1,0 +1,60 @@
+{
+  "aizynthfinder": {
+    "role": "합성 경로",
+    "repository": "https://github.com/MolecularAI/aizynthfinder",
+    "version": "4.4.1",
+    "model": "uspto (Zenodo 공개 모델)",
+    "stock": "zinc + documented_catalog",
+    "executed": true
+  },
+  "synthex": {
+    "role": "합성 경로",
+    "repository": "https://github.com/schwallergroup/synthex/tree/submission",
+    "commit": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd",
+    "reason": "실행하지 않음",
+    "executed": false
+  },
+  "askcos_context_recommender": {
+    "role": "합성 조건",
+    "repository": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+    "commit": "d3422bf7681d6dd62abec214ac2ddbb319d6031f",
+    "model": "v2 FP",
+    "endpoint": "POST /api/v2/condition/FP",
+    "environment": "conda, Python 3.8.17, tensorflow-cpu 2.7.4, rdkit 2020.09.5 (Docker 미사용)",
+    "executed": true
+  },
+  "parrot": {
+    "role": "합성 조건",
+    "repository": "https://github.com/wangxr0526/Parrot",
+    "commit": "0fb2325567e21011589641544e32427c8244e2a9",
+    "config": "configs/config_inference_use_uspto.yaml",
+    "predicts_temperature": false,
+    "executed": true
+  },
+  "yield_bert": {
+    "role": "산출율",
+    "repository": "https://github.com/rxn4chemistry/rxn_yields",
+    "commit": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+    "checkpoint": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+    "training_reaction_class": "Buchwald-Hartwig coupling",
+    "executed": true
+  },
+  "drfp": {
+    "role": "산출율",
+    "repository": "https://github.com/reymond-group/drfp",
+    "version": "0.3.7",
+    "regressor": "random forest",
+    "executed": true
+  },
+  "report_writer": {
+    "role": "보고서 작성",
+    "model": "solar-pro4 (Solar Pro 4)",
+    "harness": "OpenCode",
+    "reasoning_effort": "max",
+    "request_max_tokens": 32000,
+    "context_limit": 524288,
+    "output_limit": 131072,
+    "note": "reasoning_effort 를 비우면 추론이 꺼진다. request_max_tokens 는 OpenCode 가 고정해 보내는 값이며 추론 토큰이 이 한도를 답변과 나눠 쓴다.",
+    "executed": true
+  }
+}

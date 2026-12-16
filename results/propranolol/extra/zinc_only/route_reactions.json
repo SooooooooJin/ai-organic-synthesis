@@ -1,0 +1,16 @@
+[
+  {
+    "forward_step": 1,
+    "unique_reaction_id": "U2",
+    "forward_reaction_smiles": "O=C(OO)c1cccc(Cl)c1.C=CCOc1cccc2ccccc12>>c1ccc2c(OCC3CO3)cccc2c1",
+    "supported_reaction_class": "unclassified",
+    "retrosynthetic_depth": 2
+  },
+  {
+    "forward_step": 2,
+    "unique_reaction_id": "U1",
+    "forward_reaction_smiles": "CC(C)N.c1ccc2c(OCC3CO3)cccc2c1>>CC(C)NCC(O)COc1cccc2ccccc12",
+    "supported_reaction_class": "terminal_epoxide_amine_opening",
+    "retrosynthetic_depth": 1
+  }
+]

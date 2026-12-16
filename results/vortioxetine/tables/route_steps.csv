@@ -1,0 +1,3 @@
+﻿forward_step,id,reaction_class_ko,reactants,product,policy_probability,aizynth_template_label,reactant_stock
+1,U2,반응 유형 미확인,2-아미노벤젠싸이올 + 비스(2-클로로에틸)아민,2-(피페라진-1-일)벤젠싸이올,0.1966,0.0 Unrecognized,2-아미노벤젠싸이올: ZINC; 비스(2-클로로에틸)아민: ZINC
+2,U1,반응 유형 미확인,"2,4-다이메틸아닐린 + 2-(피페라진-1-일)벤젠싸이올",보르티옥세틴,0.5792,0.0 Unrecognized,"2,4-다이메틸아닐린: ZINC; 2-(피페라진-1-일)벤젠싸이올: 앞 단계 생성물"

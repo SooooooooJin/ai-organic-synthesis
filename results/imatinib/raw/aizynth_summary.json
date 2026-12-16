@@ -1,0 +1,52 @@
+{
+  "label": "imatinib",
+  "target_smiles": "Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+  "target_in_original_stock": false,
+  "policy": "uspto",
+  "aizynthfinder_version": "4.4.1",
+  "rdkit_version": "2023.09.6",
+  "search_limits": {
+    "iterations": 300,
+    "seconds": 90,
+    "max_transforms": 5,
+    "seed": 42
+  },
+  "elapsed_seconds": 33.741,
+  "statistics": {
+    "target": "Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+    "search_time": 33.67477536201477,
+    "first_solution_time": 1.6152307987213135,
+    "first_solution_iteration": 1,
+    "number_of_nodes": 1133,
+    "max_transforms": 5,
+    "max_children": 30,
+    "number_of_routes": 312,
+    "number_of_solved_routes": 181,
+    "top_score": 0.994039853898894,
+    "is_solved": true,
+    "number_of_steps": 2,
+    "number_of_precursors": 3,
+    "number_of_precursors_in_stock": 3,
+    "precursors_in_stock": "Clc1nccc(-c2cccnc2)n1, COC(=O)c1ccc(CN2CCN(C)CC2)cc1, Cc1ccc(N)cc1N",
+    "precursors_not_in_stock": "",
+    "precursors_availability": "zinc;zinc;zinc",
+    "policy_used_counts": {
+      "uspto": 1132
+    },
+    "profiling": {
+      "expansion_calls": 830,
+      "reactants_generations": 2015,
+      "iterations": 300
+    }
+  },
+  "route_count": 8,
+  "stock_solved_multistep_route_count": 6,
+  "selected_route_index": 0,
+  "selection_minimum_steps": 2,
+  "selected_stock_sources": [
+    "zinc"
+  ],
+  "catalog_entry_count": 0,
+  "target_in_selected_stock_before_search": false,
+  "config_sha256": "715cc1dee0d64a069f2a04382ca8b526d4f895775cda13a71e6fcc12339644b1"
+}
