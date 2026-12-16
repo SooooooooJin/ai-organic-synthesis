@@ -1,0 +1,52 @@
+{
+  "label": "paclitaxel",
+  "target_smiles": "CC1=C2[C@@H](C(=O)[C@@]3([C@H](C[C@@H]4[C@]([C@H]3[C@@H]([C@@](C2(C)C)(C[C@@H]1OC(=O)[C@@H]([C@H](C5=CC=CC=C5)NC(=O)C6=CC=CC=C6)O)O)OC(=O)C7=CC=CC=C7)(CO4)OC(=O)C)O)C)OC(=O)C",
+  "target_in_original_stock": false,
+  "policy": "uspto",
+  "aizynthfinder_version": "4.4.1",
+  "rdkit_version": "2023.09.6",
+  "search_limits": {
+    "iterations": 300,
+    "seconds": 60,
+    "max_transforms": 5,
+    "seed": 42
+  },
+  "elapsed_seconds": 60.192,
+  "statistics": {
+    "target": "CC(=O)O[C@@H]1C(=O)[C@@]2(C)[C@H]([C@H](OC(=O)c3ccccc3)[C@]3(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)c4ccccc4)c4ccccc4)C(C)=C1C3(C)C)[C@]1(OC(C)=O)CO[C@@H]1C[C@@H]2O",
+    "search_time": 60.09654498100281,
+    "first_solution_time": 0,
+    "first_solution_iteration": 0,
+    "number_of_nodes": 827,
+    "max_transforms": 5,
+    "max_children": 31,
+    "number_of_routes": 385,
+    "number_of_solved_routes": 0,
+    "top_score": 0.7734470710684997,
+    "is_solved": false,
+    "number_of_steps": 5,
+    "number_of_precursors": 5,
+    "number_of_precursors_in_stock": 4,
+    "precursors_in_stock": "CC(=O)OC(C)=O, CC(=O)OC(C)=O, O=C(O)c1ccccc1, O=C(O)c1ccccc1",
+    "precursors_not_in_stock": "CC1=C2[C@H](O)C(=O)[C@@]3(C)[C@H]([C@H](O)[C@](O)(C[C@@H]1OC(=O)[C@H](O)[C@@H](NC(=O)c1ccccc1)c1ccccc1)C2(C)C)[C@]1(O)CO[C@@H]1C[C@@H]3O",
+    "precursors_availability": "zinc;zinc;zinc;zinc;Not in stock",
+    "policy_used_counts": {
+      "uspto": 826
+    },
+    "profiling": {
+      "expansion_calls": 442,
+      "reactants_generations": 1671,
+      "iterations": 137
+    }
+  },
+  "route_count": 6,
+  "stock_solved_multistep_route_count": 0,
+  "selected_route_index": null,
+  "selection_minimum_steps": 2,
+  "selected_stock_sources": [
+    "zinc"
+  ],
+  "catalog_entry_count": 0,
+  "target_in_selected_stock_before_search": false,
+  "config_sha256": "715cc1dee0d64a069f2a04382ca8b526d4f895775cda13a71e6fcc12339644b1"
+}

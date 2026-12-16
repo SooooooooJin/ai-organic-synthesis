@@ -4,28 +4,28 @@
 
 | 도구 | 구분 | 내용 |
 |---|---|---|
-| SynthEx | `config_error` | 실제 목표 물질 실행에 필요한 LLM 접근이 없어 실행하지 못함 (아래 첫 항목) |
+| SynthEx | 실패 없음 | 게이트웨이 어댑터를 더해 실행함. 경로 생성 3단계를 끝냈고 실패 기록이 없음 (아래 첫 항목) |
 | AiZynthFinder | 실패 없음 | 경로 64개 중 43개가 재고에서 완성됨. `route_failure`에 해당하지 않음 |
 | ASKCOS, Parrot | 실패 없음 | 두 단계 모두 후보 3개를 받음 |
 | Yield-BERT, DRFP | 실패 없음 | 숫자는 나왔으나 적용 판정이 "아니오"라 보고 수율은 없음 (모델 오류가 아님) |
 
-`route_failure`는 탐색이 끝났으나 조건에 맞는 경로가 없을 때만 쓴다. 이 물질에서는 경로가 있으므로
-쓰지 않았다. SynthEx 미실행은 경로가 없어서가 아니라 실행하지 못한 것이어서 `config_error`로 둔다.
+`route_failure`는 탐색이 끝났으나 조건에 맞는 경로가 없을 때만 쓴다. 이 물질에서는 다섯 도구 모두
+경로나 후보를 냈으므로 쓰지 않았다.
 
-## synthex (config_error)
+## synthex (해결함 — 게이트웨이 어댑터를 더해 실행)
 
-- 중단 단계: 아스피린 경로 생성
-- 시각: 2026-12-17T00:47+09:00
-- 구분: `config_error` (설정·자격 증명 문제이며 경로 탐색 실패가 아니다)
-- 내용: SynthEx로 아스피린 경로를 생성하려면 Gemini API 키가 필요하다. 보유한 키는 Solar와
-  Upstage용이며 SynthEx의 모델 어댑터는 Google Gen AI SDK를 쓰므로 그대로 쓸 수 없다.
-  키가 없어 `synthex plan`을 실행하지 못했다.
-
-```
-GEMINI_API_KEY=your-key   # .env 에 필요하나 보유한 키가 없다
-```
-
-- 대체 값을 만들지 않았다. 오프라인 데모의 모의 응답을 아스피린 결과로 쓰지 않았다.
+- 처음 막힌 지점: SynthEx 배포본은 모델 어댑터가 Google Gen AI SDK 하나뿐이어서 `GEMINI_API_KEY`를
+  요구한다. 보유한 키는 수업 게이트웨이 키(`BAZE_API_KEY`)이고 Gemini 키가 아니다.
+- 조치: 배포본의 설정에 `provider: openai_compatible`을 더하고, OpenAI `/chat/completions` 형식으로
+  모델을 부르는 어댑터(`src/synthex/integrations/openai_compatible.py`, 168줄)를 새로 썼다.
+  키 자체는 설정에 적지 않고 환경변수 이름(`api_key_env`)만 적는다. 고친 내용은
+  `extra/synthex_gateway_adapter.patch`에 있다.
+- 확인: 게이트웨이가 `solar-pro4`와 `gemini-3.1-pro-preview`를 모두 받고, `solar-pro4`는
+  함수 호출(tool calling)도 응답한다. SynthEx의 에이전트 단계에 함수 호출이 필요하다.
+- 결과: 아스피린에 실행해 strategies, routes, reviewed_routes 3단계를 끝냈다. `failure`는 비어 있다.
+  사용한 모델은 `gemini-3.1-pro-preview`이며 LLM 호출 27회, 토큰 154,662개를 썼다.
+- 남은 단계(analyse, complete)는 실행하지 않았다.
+- 주의: 이 어댑터는 배포본에 없는 코드다. 보고서에는 모델을 고쳐서 실행했다고 쓴다.
 
 ## synthex 설치·데모 (해결함)
 
