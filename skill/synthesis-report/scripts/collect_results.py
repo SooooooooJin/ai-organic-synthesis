@@ -275,9 +275,14 @@ def yield_section(raw, steps):
                 "mean_baseline_mae_pp": round(met["mean_baseline_mae_percentage_points"], 2),
             },
         },
-        "reasons": {
-            "yieldbert": yb["route_step_results"][0]["applicability_reason"],
-            "drfp": dr["route_step_results"][0]["applicability_reason"],
+        # 단계마다 불통과 이유가 다르므로 단계별로 적는다. 한 단계의 이유를
+        # 경로 전체의 이유로 쓰면 다른 단계의 이유가 사라진다.
+        "reasons_by_step": {
+            sid: {
+                "yieldbert": yb_by[sid]["applicability_reason"],
+                "drfp": dr_by[sid]["applicability_reason"],
+            }
+            for sid in per_step
         },
         "ranking_permitted": bool(yb["route_ranking_permitted"] or dr["route_ranking_permitted"]),
     }
