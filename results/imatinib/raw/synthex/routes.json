@@ -1,0 +1,263 @@
+[
+  {
+    "route": {
+      "format_version": "routejson-1.0",
+      "metadata": {},
+      "steps": [
+        {
+          "conditions": "Palladium-catalyzed, basic conditions, elevated temperature, inert atmosphere.",
+          "description": "Palladium-catalyzed Buchwald-Hartwig C-N cross-coupling to form the biaryl C-N bond between the 4-methyl-2-chlorobenzoyl chloride derivative and the 4-(dimethylaminomethyl)aniline derivative bearing the pyridine and pyrrole rings.",
+          "id": "S1",
+          "kind": "key",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 24,
+              "map_b": 25,
+              "op": "break_bond"
+            },
+            {
+              "fragment_smiles": "*Cl",
+              "map_idx": 24,
+              "op": "add_group",
+              "order": 1
+            },
+            {
+              "map_idx": 25,
+              "n": 2,
+              "op": "set_explicit_h"
+            }
+          ],
+          "rationale": "The key strategic disconnection is the biaryl C-N bond (c:24-NH:25) that links the 4-methylbenzoyl-derived ring to the pyridine-pyrrole aniline moiety. Breaking this bond and installing a chloride leaving group on the aryl ring (c:24) and an additional hydrogen on the aniline nitrogen (NH:25) yields the two Buchwald-Hartwig coupling precursors: a 4-methyl-2-chlorobenzoyl chloride derivative and a 4-(dimethylaminomethyl)aniline derivative. The amide bond (c:5-NH-C(=O)-c:9) is retained in the precursors and will be addressed in a subsequent step."
+        },
+        {
+          "conditions": "Forward reaction: amide coupling between an acid chloride and an amine, basic conditions, aprotic solvent, ambient to low temperature.",
+          "description": "Retro-amide disconnection: break the amide C-N bond (NH:6-C:7) to reveal a 4-methyl-2-chloroaniline derivative and a 4-(piperidin-1-ylmethyl)benzoyl chloride derivative.",
+          "id": "S2",
+          "kind": "key",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 6,
+              "map_b": 7,
+              "op": "break_bond"
+            },
+            {
+              "fragment_smiles": "*Cl",
+              "map_idx": 7,
+              "op": "add_group",
+              "order": 1
+            },
+            {
+              "map_idx": 6,
+              "n": 2,
+              "op": "set_explicit_h"
+            }
+          ],
+          "rationale": "The amide bond (c:5-NH:6-C:7(=O:8)-c:9) is disconnected at the NH-C(=O) bond. This yields a 4-methyl-2-chloroaniline (c:5-NH2 with CH3 at c:2 and Cl at c:24) and a benzoyl chloride (c:9-C(=O)Cl with the piperidine group at c:12). The acid chloride is the activated form for forward amide coupling with the aniline."
+        },
+        {
+          "conditions": "Forward reaction: palladium-catalyzed Suzuki-Miyaura cross-coupling, basic conditions, protic solvent, elevated temperature, inert atmosphere.",
+          "description": "Retro-Suzuki disconnection of the pyridine-pyrrole C-C bond (c:30-c:31) to reveal 4-aminopyridine-3-boronic acid and 2-chloropyrrole as precursors for a palladium-catalyzed cross-coupling.",
+          "id": "S3",
+          "kind": "key",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 30,
+              "map_b": 31,
+              "op": "break_bond"
+            },
+            {
+              "fragment_smiles": "*B(O)O",
+              "map_idx": 30,
+              "op": "add_group",
+              "order": 1
+            },
+            {
+              "fragment_smiles": "*Cl",
+              "map_idx": 31,
+              "op": "add_group",
+              "order": 1
+            }
+          ],
+          "rationale": "The pyridine-pyrrole C-C bond (c:30-c:31) is disconnected via a retro-Suzuki approach. Installing a boronic acid handle on the pyridine fragment (at c:30) and a chloride on the pyrrole fragment (at c:31) provides the two coupling partners for a forward Suzuki-Miyaura cross-coupling. This simplifies the complex aniline derivative into two simpler heterocyclic building blocks."
+        },
+        {
+          "conditions": "Forward reaction: nucleophilic substitution, basic conditions, polar aprotic solvent, ambient to elevated temperature.",
+          "description": "Retro-alkylation: disconnect the benzylic C-N bond (CH2:13-N:14) of the 4-(4-methylpiperazin-1-ylmethyl)benzoyl chloride to reveal 4-(chloromethyl)benzoyl chloride and 4-methylpiperazine.",
+          "id": "S4",
+          "kind": "supporting",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 13,
+              "map_b": 14,
+              "op": "break_bond"
+            },
+            {
+              "fragment_smiles": "*Cl",
+              "map_idx": 13,
+              "op": "add_group",
+              "order": 1
+            },
+            {
+              "map_idx": 14,
+              "n": 1,
+              "op": "set_explicit_h"
+            }
+          ],
+          "rationale": "The benzylic C-N bond between the benzene ring (c:12 via CH2:13) and the piperazine nitrogen (N:14) is disconnected via a retro-alkylation. This reveals 4-(chloromethyl)benzoyl chloride (with the benzoyl chloride and benzylic chloride) and 4-methylpiperazine as simpler precursors. The forward reaction would be a nucleophilic substitution (alkylation) of 4-methylpiperazine with 4-(chloromethyl)benzoyl chloride."
+        },
+        {
+          "conditions": "Forward reaction: benzylic chlorination of 4-methylbenzoyl chloride, radical or electrophilic conditions, appropriate chlorinating agent, controlled temperature.",
+          "description": "Retro-benzylic chlorination: disconnect the benzylic C-Cl bond (CH2:13-Cl:44) of 4-(chloromethyl)benzoyl chloride to reveal 4-methylbenzoyl chloride and HCl, simplifying the benzoyl chloride precursor to the methyl-substituted parent.",
+          "id": "S5",
+          "kind": "supporting",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 13,
+              "map_b": 44,
+              "op": "break_bond"
+            },
+            {
+              "map_idx": 13,
+              "n": 3,
+              "op": "set_explicit_h"
+            }
+          ],
+          "rationale": "The 4-(chloromethyl)benzoyl chloride contains a reactive benzylic chloride that is installed via chlorination of the methyl group in the forward direction. Disconnecting this C-Cl bond and restoring the methyl group gives 4-methylbenzoyl chloride, a simpler and more readily available precursor. The forward chlorination of the benzylic position can be achieved using standard radical or electrophilic chlorination conditions."
+        }
+      ],
+      "target": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([NH:6][C:7](=[O:8])[c:9]2[cH:10][cH:11][c:12]([CH2:13][N:14]3[CH2:15][CH2:16][N:17]([CH3:18])[CH2:19][CH2:20]3)[cH:21][cH:22]2)[cH:23][c:24]1[NH:25][c:26]1[n:27][cH:28][cH:29][c:30](-[c:31]2[cH:32][cH:33][cH:34][n:35][cH:36]2)[n:37]1"
+    },
+    "status": "ok",
+    "strategy": "Forming the biaryl amide scaffold via a palladium-catalyzed Buchwald-Hartwig C-N cross-coupling between a 4-methylbenzoyl chloride derivative and a 4-(dimethylaminomethyl)aniline derivative.",
+    "termination": "model_finished"
+  },
+  {
+    "route": {
+      "format_version": "routejson-1.0",
+      "metadata": {},
+      "steps": [],
+      "target": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([NH:6][C:7](=[O:8])[c:9]2[cH:10][cH:11][c:12]([CH2:13][N:14]3[CH2:15][CH2:16][N:17]([CH3:18])[CH2:19][CH2:20]3)[cH:21][cH:22]2)[cH:23][c:24]1[NH:25][c:26]1[n:27][cH:28][cH:29][c:30](-[c:31]2[cH:32][cH:33][cH:34][n:35][cH:36]2)[n:37]1"
+    },
+    "status": "ok",
+    "strategy": "Constructing the central amide bond using a Schotten-Baumann reaction between 4-methylbenzoic acid and 4-(dimethylaminomethyl)aniline, followed by sequential Suzuki-Miyaura couplings to install the pyridine and pyrimidine rings.",
+    "termination": "model_finished"
+  },
+  {
+    "route": {
+      "format_version": "routejson-1.0",
+      "metadata": {},
+      "steps": [
+        {
+          "conditions": "Basic or transition-metal-catalyzed conditions, polar aprotic solvent, elevated temperature.",
+          "description": "Installation of the fused heterocycle at the 2-position of the 4-methylbenzamide core via nucleophilic aromatic substitution or cross-coupling.",
+          "id": "S1",
+          "kind": "supporting",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 25,
+              "map_b": 24,
+              "op": "break_bond"
+            },
+            {
+              "map_idx": 25,
+              "n": 2,
+              "op": "set_explicit_h"
+            },
+            {
+              "map_idx": 24,
+              "n": 1,
+              "op": "set_explicit_h"
+            }
+          ],
+          "rationale": "This disconnection removes the fused heterocycle appendage at the 2-position of the 4-methylbenzamide core. According to the strategy, this heterocyclic appendage is installed via late-stage nucleophilic aromatic substitution or cross-coupling, so removing it first allows the core biaryl amide to be synthesized via convergent amide coupling of simpler precursors (4-methylbenzoic acid and 4-(dimethylaminomethyl)aniline)."
+        },
+        {
+          "conditions": "Amide coupling under basic or transition-metal-catalyzed conditions, polar aprotic solvent, ambient to elevated temperature.",
+          "description": "Disconnection of the amide bond to reveal 4-methylaniline and 4-(dimethylaminomethyl)benzoic acid as precursors for convergent amide coupling.",
+          "id": "S2",
+          "kind": "key",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 6,
+              "map_b": 7,
+              "op": "break_bond"
+            },
+            {
+              "map_idx": 6,
+              "n": 2,
+              "op": "set_explicit_h"
+            },
+            {
+              "fragment_smiles": "*O",
+              "map_idx": 7,
+              "op": "add_group",
+              "order": 1
+            }
+          ],
+          "rationale": "The strategy calls for synthesizing the core biaryl amide via convergent amide coupling. Disconnecting the amide bond (map 6–map 7) yields the amine precursor (4-methylaniline, with NH2 at map 6) and the acid precursor (4-(dimethylaminomethyl)benzoic acid, with COOH at map 7). The add_group operation installs the hydroxyl of the carboxylic acid onto the carbonyl carbon."
+        },
+        {
+          "conditions": "Transition-metal-catalyzed cross-coupling (e.g., Suzuki-Miyaura), polar aprotic solvent, elevated temperature, inert atmosphere.",
+          "description": "Disconnection of the pyridyl-pyrimidine bond in the heterocycle fragment to reveal 4-aminopyrimidine and pyridine as precursors for late-stage cross-coupling.",
+          "id": "S3",
+          "kind": "key",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 30,
+              "map_b": 31,
+              "op": "break_bond"
+            },
+            {
+              "map_idx": 30,
+              "n": 1,
+              "op": "set_explicit_h"
+            },
+            {
+              "map_idx": 31,
+              "n": 1,
+              "op": "set_explicit_h"
+            }
+          ],
+          "rationale": "The strategy calls for installing the heterocyclic appendages via late-stage nucleophilic aromatic substitution or cross-coupling. The heterocycle fragment (4-aminopyrimidine with a pyridyl substituent) can be disconnected at the pyridyl-pyrimidine bond to yield 4-aminopyrimidine and pyridine, which can be coupled via Suzuki or similar transition-metal-catalyzed cross-coupling. This continues the retrosynthetic dissection of the heterocycle appendage toward simpler, potentially stock-available precursors."
+        },
+        {
+          "conditions": "Basic conditions, polar aprotic solvent, elevated temperature for the alkylation step; bromination would require separate conditions.",
+          "description": "Disconnection of the piperazine substituent from the benzoic acid core to reveal 4-methylbenzoic acid and N-methylpiperazine as precursors for late-stage alkylation.",
+          "id": "S4",
+          "kind": "supporting",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 13,
+              "map_b": 14,
+              "op": "break_bond"
+            },
+            {
+              "map_idx": 13,
+              "n": 3,
+              "op": "set_explicit_h"
+            },
+            {
+              "map_idx": 14,
+              "n": 1,
+              "op": "set_explicit_h"
+            }
+          ],
+          "rationale": "The strategy calls for synthesizing the core biaryl amide from 4-methylbenzoic acid and 4-(dimethylaminomethyl)aniline. The piperazine substituent on the benzoic acid ring can be disconnected at the CH2-N bond to reveal 4-methylbenzoic acid (with a methyl group at the 2-position) and N-methylpiperazine. The forward reaction would proceed via activation of the methyl group (e.g., bromination) followed by alkylation with N-methylpiperazine, consistent with late-stage functionalization."
+        }
+      ],
+      "target": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([NH:6][C:7](=[O:8])[c:9]2[cH:10][cH:11][c:12]([CH2:13][N:14]3[CH2:15][CH2:16][N:17]([CH3:18])[CH2:19][CH2:20]3)[cH:21][cH:22]2)[cH:23][c:24]1[NH:25][c:26]1[n:27][cH:28][cH:29][c:30](-[c:31]2[cH:32][cH:33][cH:34][n:35][cH:36]2)[n:37]1"
+    },
+    "status": "ok",
+    "strategy": "Synthesizing the core biaryl amide through a convergent amide coupling of 4-methylbenzoic acid and 4-(dimethylaminomethyl)aniline, with the heterocyclic appendages installed via late-stage nucleophilic aromatic substitution or cross-coupling.",
+    "termination": "model_finished"
+  }
+]

@@ -46,6 +46,46 @@ index 00d7913..2d701d6 100644
      leaf_completer = None
      if include_completion and config.completion.enabled:
          from synthex.integrations.aizynthfinder import AiZynthFinderLeafCompleter
+diff --git a/src/synthex/cli.py b/src/synthex/cli.py
+index f6b541c..93b7f06 100644
+--- a/src/synthex/cli.py
++++ b/src/synthex/cli.py
+@@ -31,7 +31,7 @@ def _write_text(text: str, output: str | None) -> None:
+     if output:
+         destination = Path(output)
+         destination.parent.mkdir(parents=True, exist_ok=True)
+-        destination.write_text(text)
++        destination.write_text(text, encoding="utf-8")
+     else:
+         print(text)
+ 
+@@ -91,7 +91,7 @@ def _schema_export(args: argparse.Namespace) -> None:
+     destination = Path(args.output)
+     destination.mkdir(parents=True, exist_ok=True)
+     for filename, schema in schemas.items():
+-        (destination / filename).write_text(json.dumps(schema, indent=2) + "\n")
++        (destination / filename).write_text(json.dumps(schema, indent=2) + "\n", encoding="utf-8")
+     print(f"wrote {len(schemas)} schemas to {destination}")
+ 
+ 
+@@ -210,7 +210,7 @@ def _batch(args: argparse.Namespace) -> None:
+         return batch_results
+ 
+     results = asyncio.run(run_all())
+-    (root / "benchmark-results.json").write_text(json.dumps(results, indent=2) + "\n")
++    (root / "benchmark-results.json").write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
+     failures = sum(item["status"] == "failed" for item in results)
+     print(f"processed {len(results)} targets ({failures} failed)")
+     if failures:
+@@ -404,7 +404,7 @@ def _import_legacy(args: argparse.Namespace) -> None:
+         "source_filename": selected.name,
+         "route": route.model_dump(mode="json"),
+     }
+-    (output / "route.imported.json").write_text(json.dumps(payload, indent=2) + "\n")
++    (output / "route.imported.json").write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+     print(f"imported {selected.name} to {output / 'route.imported.json'}")
+ 
+ 
 diff --git a/src/synthex/config.py b/src/synthex/config.py
 index f96a9dd..e29b61b 100644
 --- a/src/synthex/config.py
@@ -77,6 +117,35 @@ index f96a9dd..e29b61b 100644
  class AgentConfig(ConfigModel):
      strategy_count: int = Field(default=3, ge=1)
      route_step_limit: int = Field(default=25, ge=1)
+diff --git a/src/synthex/pipeline.py b/src/synthex/pipeline.py
+index f4ac3d6..1ca8d86 100644
+--- a/src/synthex/pipeline.py
++++ b/src/synthex/pipeline.py
+@@ -238,7 +238,7 @@ class SynthexPipeline:
+                 tree = {"strategy_prompt": item["strategy"]} | tree
+             trees.append(tree)
+         (store.root / f"{stage}.tree.json").write_text(
+-            json.dumps(trees, indent=2, ensure_ascii=False) + "\n"
++            json.dumps(trees, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+         )
+ 
+     @staticmethod
+diff --git a/src/synthex/routejson/io.py b/src/synthex/routejson/io.py
+index 8715d5c..8f059a1 100644
+--- a/src/synthex/routejson/io.py
++++ b/src/synthex/routejson/io.py
+@@ -51,9 +51,9 @@ def save_plan(plan: dict[str, Any], path: str | Path) -> None:
+     p = Path(path)
+     p.parent.mkdir(parents=True, exist_ok=True)
+     if p.suffix.lower() == ".json":
+-        p.write_text(json.dumps(plan, indent=2))
++        p.write_text(json.dumps(plan, indent=2), encoding="utf-8")
+     else:
+-        p.write_text(plan_to_yaml(plan))
++        p.write_text(plan_to_yaml(plan), encoding="utf-8")
+ 
+ 
+ def load_plan(path: str | Path) -> dict[str, Any]:
 --- /dev/null
 +++ b/src/synthex/integrations/openai_compatible.py
 +"""OpenAI-compatible chat-completions implementation of the provider-neutral LLM contract.
