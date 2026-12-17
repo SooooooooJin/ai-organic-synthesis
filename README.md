@@ -9,12 +9,20 @@
 | 위치 | 내용 |
 |---|---|
 | `skill/synthesis-report/SKILL.md` | 보고서를 쓰는 모델이 따르는 지침. 모델 6종의 저장소 주소, 모델별 입력·실행·출력·해석 주의, 수율 적용 판정, 보고서 구성, 문체 규칙, 실패 처리 |
-| `skill/synthesis-report/scripts/` | 모델 실행 코드(`run_aizynth.py`, `run_models.py`, `worker_*.py`)와 후처리 코드(`collect_results.py`, `make_figures.py`, `check_numbers.py`, `md_to_docx.py`) |
+| `skill/synthesis-report/scripts/` | 모델 실행 코드(`run_aizynth.py`, `run_models.py`, `worker_*.py`)와 후처리·검사 코드(`collect_results.py`, `make_figures.py`, `check_numbers.py`, `check_rerun.py`, `md_to_docx.py`) |
 | `results/<물질>/` | 입력(`input.json`), 모델 원본 출력(`raw/`), 이름·단계 설명(`names.json`, `step_notes.md`), 정리 결과(`summary.json`, `tables/`), 실패 기록(`failures.md`), 추가 분석(`extra/`) |
 | `report/` | `report.md`, `report.docx`, `figures/` |
 | `tools/check_keys.py` | 제출 전 API 키 노출 검사 |
 
-물질 폴더는 `propranolol`(기준), `imatinib`(메인), `vortioxetine`(추가), `aspirin`(실패 사례) 네 개다.
+물질 폴더는 다섯 개다.
+
+| 폴더 | 역할 |
+|---|---|
+| `propranolol` | 기준. 수업 예시와 같은 물질 |
+| `imatinib` | 메인 |
+| `vortioxetine` | 추가 사례 |
+| `paclitaxel` | 실패 사례. 경로 385개를 탐색했으나 재고에서 완성된 경로가 없다 |
+| `aspirin` | 수업에서 보고된 실패가 재현되지 않은 사례 |
 
 ## 사용하는 모델
 

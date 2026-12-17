@@ -1,0 +1,66 @@
+{
+  "substance": "imatinib",
+  "runs": 3,
+  "checked_at": "2026-12-18T01:45:01+09:00",
+  "models": {
+    "parrot": {
+      "status": "ok",
+      "outputs": {
+        "parrot_raw.csv": {
+          "identical_across_runs": true,
+          "same_at_report_precision": true,
+          "largest_numeric_gap": 0.0,
+          "notes": [],
+          "identical_to_saved_raw": true,
+          "same_at_report_precision_vs_saved_raw": true,
+          "largest_numeric_gap_vs_saved_raw": 0.0,
+          "notes_vs_saved_raw": []
+        }
+      }
+    },
+    "yieldbert": {
+      "status": "ok",
+      "outputs": {
+        "yieldbert_route_results.json": {
+          "identical_across_runs": true,
+          "same_at_report_precision": true,
+          "largest_numeric_gap": 0.0,
+          "notes": [],
+          "identical_to_saved_raw": true,
+          "same_at_report_precision_vs_saved_raw": true,
+          "largest_numeric_gap_vs_saved_raw": 0.0,
+          "notes_vs_saved_raw": []
+        }
+      }
+    },
+    "drfp": {
+      "status": "ok",
+      "outputs": {
+        "drfp_route_results.json": {
+          "identical_across_runs": false,
+          "same_at_report_precision": true,
+          "largest_numeric_gap": 1.4210854715202004e-14,
+          "notes": [
+            "2회차: 수치가 가장 많이 달라진 항목: route_step_results[1].raw_model_output_percent"
+          ],
+          "identical_to_saved_raw": false,
+          "same_at_report_precision_vs_saved_raw": true,
+          "largest_numeric_gap_vs_saved_raw": 7.105427357601002e-15,
+          "notes_vs_saved_raw": [
+            "수치가 가장 많이 달라진 항목: route_step_results[1].raw_model_output_percent, route_step_results[0].raw_model_output_percent"
+          ]
+        },
+        "drfp_heldout_metrics.json": {
+          "identical_across_runs": true,
+          "same_at_report_precision": true,
+          "largest_numeric_gap": 0.0,
+          "notes": [],
+          "identical_to_saved_raw": true,
+          "same_at_report_precision_vs_saved_raw": true,
+          "largest_numeric_gap_vs_saved_raw": 0.0,
+          "notes_vs_saved_raw": []
+        }
+      }
+    }
+  }
+}
