@@ -14,9 +14,12 @@ route_reactions.json 만 복사해 워커를 돌린 뒤, 출력 파일을 1회�
 판정은 하지 않는다. 같았는지 달랐는지와 차이의 크기만 적는다. 차이가 있을 때 그 원인(난수,
 스레드 수, 입력 순서 등)은 이 스크립트가 알 수 없으므로 쓰지 않는다.
 
+ASKCOS 는 로컬 서버(기본 http://localhost:9901, ASKCOS_URL 로 바꾼다)가 떠 있어야 검사한다.
+서버가 꺼져 있으면 그 모델만 error 로 기록하고 나머지는 계속한다.
+
 사용: python check_rerun.py --dir results/imatinib --models-root <폴더> --runs 3
      python check_rerun.py --dir results/imatinib --runs 2 --only yieldbert
-ASKCOS 는 로컬 서버가 필요하므로 여기서 다루지 않는다(--only 선택지에 없다).
+     python check_rerun.py --dir results/imatinib --runs 3 --only askcos   # 모델 폴더 없이 된다
 """
 import argparse
 import csv
@@ -29,10 +32,11 @@ import sys
 import tempfile
 from pathlib import Path
 
-from run_models import OUTPUTS, model_python
+from run_models import OUTPUTS, model_python, run_askcos
 
 SCRIPTS = Path(__file__).resolve().parent
-WORKERS = ("parrot", "yieldbert", "drfp")
+WORKERS = ("askcos", "parrot", "yieldbert", "drfp")
+SERVER_ONLY = ("askcos",)  # 로컬 서버로 추론한다. 모델 폴더도 가상환경도 쓰지 않는다
 # 보고서는 수치를 소수 둘째 자리까지 쓴다. 그 자리에서 값이 바뀌지 않으면 보고서는 같은 값을 쓴다.
 REPORT_PRECISION = 0.005
 
@@ -105,10 +109,13 @@ def compare(reference_text, text, name):
         + (["수치가 가장 많이 달라진 항목: " + ", ".join(where)] if where else []), rounds_same
 
 
-def run_once(name, root, work):
-    """임시 raw 폴더에서 워커를 한 번 실행하고 {출력 파일 이름: 내용} 을 돌려준다."""
+def run_once(name, root, work, steps):
+    """임시 raw 폴더에서 한 번 실행하고 {출력 파일 이름: 내용} 을 돌려준다."""
     work.mkdir(parents=True)
     shutil.copy2(SOURCE_STEPS, work / "route_reactions.json")
+    if name in SERVER_ONLY:
+        run_askcos(steps, work)
+        return {n: (work / n).read_text(encoding="utf-8") for n in OUTPUTS[name]}
     command = [model_python(name, root), "-B", "-X", "utf8", str(SCRIPTS / ("worker_%s.py" % name)),
                "--root", str(root), "--raw", str(work.resolve())]
     log = work / "run.log"
@@ -132,14 +139,16 @@ def main():
 
     import os
     root = Path(args.models_root or os.environ.get("CHEM_MODELS_ROOT", "")).resolve()
-    if not root.is_dir():
-        ap.error("--models-root 또는 CHEM_MODELS_ROOT 가 필요하다")
+    if not root.is_dir() and any(n not in SERVER_ONLY for n in args.only):
+        ap.error("--models-root 또는 CHEM_MODELS_ROOT 가 필요하다(%s 만 검사할 때는 없어도 된다)"
+                 % ", ".join(SERVER_ONLY))
 
     global SOURCE_STEPS
     raw = args.dir / "raw"
     SOURCE_STEPS = raw / "route_reactions.json"
     if not SOURCE_STEPS.exists():
         ap.error("%s 가 없다" % SOURCE_STEPS)
+    steps = json.loads(SOURCE_STEPS.read_text(encoding="utf-8"))
 
     base = Path(args.work) if args.work else Path(tempfile.mkdtemp(prefix="rerun_"))
     report = {"substance": args.dir.name, "runs": args.runs,
@@ -153,7 +162,7 @@ def main():
             texts = []
             for i in range(args.runs):
                 started = datetime.datetime.now()
-                texts.append(run_once(name, root, base / name / ("run%d" % (i + 1))))
+                texts.append(run_once(name, root, base / name / ("run%d" % (i + 1)), steps))
                 print("  %d회차 %.1f초" % (i + 1, (datetime.datetime.now() - started).total_seconds()), flush=True)
         except Exception as exc:
             entry["status"] = "error"
