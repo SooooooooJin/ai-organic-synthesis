@@ -1,0 +1,258 @@
+{
+  "substance": "propranolol",
+  "method": "PM6, COSMO 물(EPS=78.4), MOPAC. pKa 는 기준 물질로 맞춘 상관식이며 직접 계산한 값이 아니다.",
+  "correlation": {
+    "slope": 0.3728503696094683,
+    "intercept": 43.20925079460157,
+    "r_squared": 0.9300867482156989,
+    "rmse_pka_units": 1.269411368579184,
+    "rmse_by_kind": {
+      "alcohol": 0.4690343193141132,
+      "phenol": 1.4974148465664368,
+      "acid": 1.8849671834259196
+    },
+    "reference_count": 13
+  },
+  "references": [
+    {
+      "name": "물",
+      "smiles": "O",
+      "kind": "alcohol",
+      "experimental_pka": 15.7,
+      "deprotonation_enthalpy_kcal_per_mol": -71.92164,
+      "fitted_pka": 16.393240737682454,
+      "error": 0.693240737682455
+    },
+    {
+      "name": "메탄올",
+      "smiles": "CO",
+      "kind": "alcohol",
+      "experimental_pka": 15.5,
+      "deprotonation_enthalpy_kcal_per_mol": -73.40531,
+      "fitted_pka": 15.84005382980397,
+      "error": 0.3400538298039706
+    },
+    {
+      "name": "에탄올",
+      "smiles": "CCO",
+      "kind": "alcohol",
+      "experimental_pka": 16.0,
+      "deprotonation_enthalpy_kcal_per_mol": -72.29583,
+      "fitted_pka": 16.253723857878285,
+      "error": 0.2537238578782848
+    },
+    {
+      "name": "2-프로판올",
+      "smiles": "CC(C)O",
+      "kind": "alcohol",
+      "experimental_pka": 17.1,
+      "deprotonation_enthalpy_kcal_per_mol": -70.77979,
+      "fitted_pka": 16.81897993222102,
+      "error": -0.28102006777898225
+    },
+    {
+      "name": "tert-뷰탄올",
+      "smiles": "CC(C)(C)O",
+      "kind": "alcohol",
+      "experimental_pka": 17.0,
+      "deprotonation_enthalpy_kcal_per_mol": -70.54332,
+      "fitted_pka": 16.907147859122578,
+      "error": -0.09285214087742233
+    },
+    {
+      "name": "2,2,2-트라이플루오로에탄올",
+      "smiles": "OCC(F)(F)F",
+      "kind": "alcohol",
+      "experimental_pka": 12.5,
+      "deprotonation_enthalpy_kcal_per_mol": -84.39150999999998,
+      "fitted_pka": 11.743845099200438,
+      "error": -0.7561549007995616
+    },
+    {
+      "name": "페놀",
+      "smiles": "Oc1ccccc1",
+      "kind": "phenol",
+      "experimental_pka": 9.95,
+      "deprotonation_enthalpy_kcal_per_mol": -91.76762000000001,
+      "fitted_pka": 8.993659759420332,
+      "error": -0.9563402405796673
+    },
+    {
+      "name": "4-메틸페놀",
+      "smiles": "Cc1ccc(O)cc1",
+      "kind": "phenol",
+      "experimental_pka": 10.26,
+      "deprotonation_enthalpy_kcal_per_mol": -90.50072,
+      "fitted_pka": 9.466023892678571,
+      "error": -0.7939761073214289
+    },
+    {
+      "name": "4-클로로페놀",
+      "smiles": "Oc1ccc(Cl)cc1",
+      "kind": "phenol",
+      "experimental_pka": 9.38,
+      "deprotonation_enthalpy_kcal_per_mol": -94.19786,
+      "fitted_pka": 8.087543877180622,
+      "error": -1.2924561228193792
+    },
+    {
+      "name": "4-나이트로페놀",
+      "smiles": "O=[N+]([O-])c1ccc(O)cc1",
+      "kind": "phenol",
+      "experimental_pka": 7.15,
+      "deprotonation_enthalpy_kcal_per_mol": -103.1457,
+      "fitted_pka": 4.751338425974232,
+      "error": -2.398661574025768
+    },
+    {
+      "name": "폼산",
+      "smiles": "O=CO",
+      "kind": "acid",
+      "experimental_pka": 3.75,
+      "deprotonation_enthalpy_kcal_per_mol": -98.62924000000001,
+      "fitted_pka": 6.435302206300612,
+      "error": 2.6853022063006122
+    },
+    {
+      "name": "아세트산",
+      "smiles": "CC(=O)O",
+      "kind": "acid",
+      "experimental_pka": 4.76,
+      "deprotonation_enthalpy_kcal_per_mol": -100.1412,
+      "fitted_pka": 5.871567361465885,
+      "error": 1.1115673614658856
+    },
+    {
+      "name": "벤조산",
+      "smiles": "O=C(O)c1ccccc1",
+      "kind": "acid",
+      "experimental_pka": 4.2,
+      "deprotonation_enthalpy_kcal_per_mol": -100.63468,
+      "fitted_pka": 5.6875731610710005,
+      "error": 1.4875731610710003
+    }
+  ],
+  "targets": [
+    {
+      "smiles": "Oc1cccc2ccccc12",
+      "steps": [
+        {
+          "step": "U2",
+          "role": "반응물"
+        }
+      ],
+      "multiple_acidic_sites": false,
+      "charge_check": {
+        "oxygen_charge": -0.513405,
+        "most_positive_hydrogen": 0.364429
+      },
+      "charge_check_passed": true,
+      "deprotonation_enthalpy_kcal_per_mol": -94.12098,
+      "estimated_pka": 8.116208613596193,
+      "estimate_uncertainty_rmse": 1.269411368579184,
+      "validation": {
+        "name": "1-나프톨",
+        "literature_pka": 9.34,
+        "source": "확인 필요",
+        "error": -1.223791386403807,
+        "within_rmse": true
+      },
+      "status": "ok",
+      "base_comparison": [
+        {
+          "model": "ASKCOS",
+          "rank": 1,
+          "adoption": "미채택(성분 충돌)",
+          "base": "수소화나트륨",
+          "conjugate_acid": "H2",
+          "conjugate_acid_pka": 35.0,
+          "step": "U2",
+          "role": "반응물",
+          "pka_difference": 26.883791386403807,
+          "deprotonation_expected": true
+        },
+        {
+          "model": "ASKCOS",
+          "rank": 2,
+          "adoption": "채택",
+          "base": "수소화나트륨",
+          "conjugate_acid": "H2",
+          "conjugate_acid_pka": 35.0,
+          "step": "U2",
+          "role": "반응물",
+          "pka_difference": 26.883791386403807,
+          "deprotonation_expected": true
+        },
+        {
+          "model": "ASKCOS",
+          "rank": 3,
+          "adoption": "대안",
+          "base": "수산화나트륨",
+          "conjugate_acid": "물",
+          "conjugate_acid_pka": 15.7,
+          "step": "U2",
+          "role": "반응물",
+          "pka_difference": 7.5837913864038065,
+          "deprotonation_expected": true
+        },
+        {
+          "model": "Parrot",
+          "rank": 1,
+          "adoption": "채택",
+          "base": "수산화나트륨",
+          "conjugate_acid": "물",
+          "conjugate_acid_pka": 15.7,
+          "step": "U2",
+          "role": "반응물",
+          "pka_difference": 7.5837913864038065,
+          "deprotonation_expected": true
+        },
+        {
+          "model": "Parrot",
+          "rank": 2,
+          "adoption": "대안",
+          "base": "탄산칼륨",
+          "conjugate_acid": "탄산수소 이온",
+          "conjugate_acid_pka": 10.33,
+          "step": "U2",
+          "role": "반응물",
+          "pka_difference": 2.2137913864038072,
+          "deprotonation_expected": true
+        },
+        {
+          "model": "Parrot",
+          "rank": 3,
+          "adoption": "대안",
+          "base": "탄산칼륨",
+          "conjugate_acid": "탄산수소 이온",
+          "conjugate_acid_pka": 10.33,
+          "step": "U2",
+          "role": "반응물",
+          "pka_difference": 2.2137913864038072,
+          "deprotonation_expected": true
+        }
+      ]
+    },
+    {
+      "smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+      "steps": [
+        {
+          "step": "U1",
+          "role": "생성물"
+        }
+      ],
+      "multiple_acidic_sites": false,
+      "charge_check": {
+        "oxygen_charge": -0.616139,
+        "most_positive_hydrogen": 0.343124
+      },
+      "charge_check_passed": true,
+      "deprotonation_enthalpy_kcal_per_mol": -73.27077,
+      "estimated_pka": 15.890217118531229,
+      "estimate_uncertainty_rmse": 1.269411368579184,
+      "status": "ok",
+      "base_comparison": []
+    }
+  ],
+  "failures": {}
+}
