@@ -1,0 +1,800 @@
+MPBPWINMPBPWIN (v1.43) Program Results:
+===============================
+SMILES : CC(=O)OC(=O)(C)
+CHEM   : 
+MOL FOR: C4 H6 O3 
+MOL WT : 102.09
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:   52.62 deg C (Adapted Stein and Brown Method)
+
+Melting Point: -107.26 deg C (Adapted Joback Method)
+Melting Point:  -82.94 deg C (Gold and Ogle Method)
+Mean Melt Pt :  -95.10 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:  -95.10 deg C (Mean Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 52.62 deg C (estimated))
+  (MP not used for liquids)
+    VP:  267 mm Hg (Antoine Method)
+      :  3.56E+004 Pa  (Antoine Method)
+    VP:  261 mm Hg (Modified Grain Method)
+      :  3.49E+004 Pa  (Modified Grain Method)
+    VP:  286 mm Hg (Mackay Method)
+      :  3.82E+004 Pa  (Mackay Method)
+  Selected VP:  264 mm Hg (Mean of Antoine & Grain methods)
+             :  3.52E+004 Pa  (Mean of Antoine & Grain methods)
+
+
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   21.98  |   43.96
+ Group |  1  |  -COO- (ester)     |   78.85  |   78.85
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  320.99
+RESULT- corr |  BOILING POINT in deg Kelvin  |  325.78
+             |  BOILING POINT in deg C       |   52.62
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   -5.10  |  -10.20
+ Group |  1  |  -COO- (ester)     |   53.60  |   53.60
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  165.90
+             |  MELTING POINT in deg C       | -107.26
+-------------------------------------------------------
+
+
+
+Water Sol from Kow (WSKOW v1.42) Results:
+========================================
+
+          Water Sol: 3.588e+005 mg/L
+
+SMILES : CC(=O)OC(=O)(C)
+CHEM   : 
+MOL FOR: C4 H6 O3 
+MOL WT : 102.09
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  -0.58 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  -0.58
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  0.546
+   Water Solubility at 25 deg C (mg/L):  3.588e+005
+
+
+
+WATERNT Program (v1.01) Results:
+===============================
+
+                  Water Sol (v1.01 est): 5.85e+005 mg/L
+
+SMILES : CC(=O)OC(=O)(C)
+CHEM   : 
+MOL FOR: C4 H6 O3 
+MOL WT : 102.09
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                |-0.3213   | -0.6425
+ Frag  |  2  |  -C(=O)O  [ester, aliphatic attach]        | 0.5757   |  1.1515
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =    0.7582
+                              Water Solubility (mg/L) at 25 dec C  =5.85e+005
+
+
+
+ECOSAR Program (v1.11) Results:
+===============================
+ECOSAR Version 1.11 Results Page
+ 
+SMILES : CC(=O)OC(=O)(C)
+CHEM   : 
+CAS Num: 
+ChemID1: 
+MOL FOR: C4 H6 O3 
+MOL WT : 102.09
+Log Kow: -0.577     (EPISuite Kowwin v1.68 Estimate)
+Log Kow:            (User Entered)
+Log Kow:            (PhysProp DB exp value - for comparison only)
+Melt Pt:            (User Entered for Wat Sol estimate)
+Melt Pt:            (deg C, PhysProp DB exp value for Wat Sol estimate)
+Wat Sol: 3.588E+005 (mg/L, EPISuite WSKowwin v1.43 Estimate)
+Wat Sol:            (User Entered)
+Wat Sol: 1.2E+005   (mg/L, PhysProp DB exp value)
+ 
+ 
+--------------------------------------
+Values used to Generate ECOSAR Profile
+--------------------------------------
+Log Kow: -0.577     (EPISuite Kowwin v1.68 Estimate)
+Wat Sol: 1.2E+005   (mg/L, PhysProp DB exp value)
+ 
+
+
+--------------------------------------
+ECOSAR v1.11 Class-specific Estimations
+--------------------------------------
+
+ ******************************************************************************
+ | Not Related to an Existing ECOSAR Class Definition                         |
+ |                                                                            |
+ | Estimates provided below use the Neutral Organics QSAR equations which     |
+ | represent baseline toxicity potential (minimum toxicity) assuming a simple |
+ | non-polar narcosis model.  Without empirical data on structurally similar  |
+ | chemicals, it is uncertain if this substance will present significantly    |
+ | higher toxicity above baseline estimates.                                  |
+ ******************************************************************************
+
+                                                                    Predicted
+ECOSAR Class                 Organism            Duration  End Pt   mg/L (ppm)
+===========================  ==================  ========  ======   ==========
+Neutral Organics           : Fish                96-hr     LC50    17312.061
+Neutral Organics           : Daphnid             48-hr     LC50     7748.095
+Neutral Organics           : Green Algae         96-hr     EC50     2157.556
+Neutral Organics           : Fish                          ChV      1278.020
+Neutral Organics           : Daphnid                       ChV       389.634
+Neutral Organics           : Green Algae                   ChV       332.583
+Neutral Organics           : Fish (SW)           96-hr     LC50    21460.881
+Neutral Organics           : Mysid               96-hr     LC50    91415.234
+Neutral Organics           : Fish (SW)                     ChV       482.749
+Neutral Organics           : Mysid (SW)                    ChV     16960.162
+Neutral Organics           : Earthworm           14-day    LC50      328.445
+
+ Note:  * = asterisk designates: Chemical may not be soluble enough to
+        measure this predicted effect. If the effect level exceeds the
+        water solubility by 10X, typically no effects at saturation (NES)
+        are reported.
+ 
+ 
+------------------------------
+Class Specific LogKow Cut-Offs
+------------------------------
+If the log Kow of the chemical is greater than the endpoint specific cut-offs
+presented below, then no effects at saturation are expected for those endpoints.
+ 
+Neutral Organics:
+----------------
+Maximum LogKow: 5.0 (Fish 96-hr LC50; Daphnid LC50, Mysid LC50)
+Maximum LogKow: 6.0 (Earthworm LC50)
+Maximum LogKow: 6.4 (Green Algae EC50)
+Maximum LogKow: 8.0 (ChV)
+ 
+
+
+
+
+
+MPBPWINMPBPWIN (v1.43) Program Results:
+===============================
+SMILES : O=C(OCc2ccccc2)c1ccccc1O
+CHEM   : 
+MOL FOR: C14 H12 O3 
+MOL WT : 228.25
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  354.87 deg C (Adapted Stein and Brown Method)
+
+Melting Point:  181.27 deg C (Adapted Joback Method)
+Melting Point:   93.54 deg C (Gold and Ogle Method)
+Mean Melt Pt :  137.41 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:  115.48 deg C (Weighted Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 354.87 deg C (estimated))
+  (Using MP: 115.48 deg C (estimated))
+    VP:  1.37E-006 mm Hg (Antoine Method)
+      :  0.000183 Pa  (Antoine Method)
+    VP:  3.37E-006 mm Hg (Modified Grain Method)
+      :  0.000449 Pa  (Modified Grain Method)
+    VP:  2.56E-005 mm Hg (Mackay Method)
+      :  0.00342 Pa  (Mackay Method)
+  Selected VP:  3.37E-006 mm Hg (Modified Grain Method)
+             :  0.000449 Pa (Modified Grain Method)
+  Subcooled liquid VP:  2.64E-005 mm Hg (25 deg C, Mod-Grain method)
+                     :  0.00352 Pa  (25 deg C, Mod-Grain method)
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  1  |  -CH2-             |   24.22  |   24.22
+ Group |  1  |  -OH (phenol)      |   70.48  |   70.48
+ Group |  1  |  -COO- (ester)     |   78.85  |   78.85
+ Group |  9  |  CH (aromatic)     |   28.53  |  256.77
+ Group |  3  |  -C (aromatic)     |   30.76  |   92.28
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  720.78
+RESULT- corr |  BOILING POINT in deg Kelvin  |  628.03
+             |  BOILING POINT in deg C       |  354.87
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  1  |  -CH2-             |   11.27  |   11.27
+ Group |  1  |  -OH (phenol)      |   82.83  |   82.83
+ Group |  1  |  -COO- (ester)     |   53.60  |   53.60
+ Group |  9  |  CH (aromatic)     |    8.13  |   73.17
+ Group |  3  |  -C (aromatic)     |   37.02  |  111.06
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  454.43
+             |  MELTING POINT in deg C       |  181.27
+-------------------------------------------------------
+
+
+
+Water Sol from Kow (WSKOW v1.42) Results:
+========================================
+
+          Water Sol: 24.59 mg/L
+
+SMILES : O=C(OCc2ccccc2)c1ccccc1O
+CHEM   : 
+MOL FOR: C14 H12 O3 
+MOL WT : 228.25
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  4.31 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  4.31
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       Phenol                0.580
+
+   Log Water Solubility  (in moles/L) :  -3.968
+   Water Solubility at 25 deg C (mg/L):  24.59
+
+
+
+WATERNT Program (v1.01) Results:
+===============================
+
+                  Water Sol (v1.01 est): 23.419 mg/L
+
+SMILES : O=C(OCc2ccccc2)c1ccccc1O
+CHEM   : 
+MOL FOR: C14 H12 O3 
+MOL WT : 228.25
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  1  |  -CH2-   [aliphatic carbon]                |-0.5370   | -0.5370
+ Frag  |  9  |  Aromatic Carbon  (C-H type)               |-0.3359   | -3.0228
+ Frag  |  1  |  -OH     [hydroxy, aromatic attach]        | 1.6578   |  1.6578
+ Frag  |  1  |  -C(=O)O  [ester, aromatic attach]         | 0.7006   |  0.7006
+ Frag  |  3  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -1.6199
+ Factor|  1  |  Ring reaction ->   -OH / -ester           |-1.4168   | -1.4168
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -3.9888
+                              Water Solubility (mg/L) at 25 dec C  =   23.419
+
+
+
+ECOSAR Program (v1.11) Results:
+===============================
+ECOSAR Version 1.11 Results Page
+ 
+SMILES : O=C(OCc2ccccc2)c1ccccc1O
+CHEM   : 
+CAS Num: 
+ChemID1: 
+MOL FOR: C14 H12 O3 
+MOL WT : 228.25
+Log Kow: 4.311      (EPISuite Kowwin v1.68 Estimate)
+Log Kow:            (User Entered)
+Log Kow:            (PhysProp DB exp value - for comparison only)
+Melt Pt:            (User Entered for Wat Sol estimate)
+Melt Pt:            (deg C, PhysProp DB exp value for Wat Sol estimate)
+Wat Sol: 24.59      (mg/L, EPISuite WSKowwin v1.43 Estimate)
+Wat Sol:            (User Entered)
+Wat Sol:            (PhysProp DB exp value)
+ 
+ 
+--------------------------------------
+Values used to Generate ECOSAR Profile
+--------------------------------------
+Log Kow: 4.311      (EPISuite Kowwin v1.68 Estimate)
+Wat Sol: 24.59      (mg/L, EPISuite WSKowwin v1.43 Estimate)
+ 
+
+
+--------------------------------------
+ECOSAR v1.11 Class-specific Estimations
+--------------------------------------
+Esters
+Phenols
+                                                                    Predicted
+ECOSAR Class                 Organism            Duration  End Pt   mg/L (ppm)
+===========================  ==================  ========  ======   ==========
+Esters                     : Fish                96-hr     LC50        1.363
+Esters                     : Daphnid             48-hr     LC50        2.213
+Esters                     : Green Algae         96-hr     EC50        0.653
+Esters                     : Fish                          ChV         0.063
+Esters                     : Daphnid                       ChV         0.778
+Esters                     : Green Algae                   ChV         0.355
+Esters                     : Fish (SW)           96-hr     LC50        1.800
+Esters                     : Mysid               96-hr     LC50        0.567
+Esters                     : Fish (SW)                     ChV         0.391
+Esters                     : Mysid (SW)                    ChV         0.375
+Esters                     : Earthworm           14-day    LC50      535.075 *
+
+Phenols                    : Fish                96-hr     LC50        0.694
+Phenols                    : Daphnid             48-hr     LC50        0.585
+Phenols                    : Green Algae         96-hr     EC50        2.149
+Phenols                    : Fish                          ChV         0.098
+Phenols                    : Daphnid                       ChV         0.111
+Phenols                    : Green Algae                   ChV         0.980
+Phenols                    : Fish (SW)           96-hr     LC50        0.204
+Phenols                    : Earthworm           14-day    LC50       24.059
+Phenols                    : Lemna gibba         7-day     EC50        0.279
+
+===========================  ==================  ========  ======   ==========
+Neutral Organic SAR        : Fish                96-hr     LC50        1.574
+(Baseline Toxicity)        : Daphnid             48-hr     LC50        1.107
+                           : Green Algae         96-hr     EC50        1.992
+                           : Fish                          ChV         0.198
+                           : Daphnid                       ChV         0.195
+                           : Green Algae                   ChV         0.839
+
+ Note:  * = asterisk designates: Chemical may not be soluble enough to
+        measure this predicted effect. If the effect level exceeds the
+        water solubility by 10X, typically no effects at saturation (NES)
+        are reported.
+ 
+ 
+------------------------------
+Class Specific LogKow Cut-Offs
+------------------------------
+If the log Kow of the chemical is greater than the endpoint specific cut-offs
+presented below, then no effects at saturation are expected for those endpoints.
+ 
+Esters:
+------
+Maximum LogKow: 5.0 (Fish 96-hr LC50; Daphnid LC50, Mysid LC50)
+Maximum LogKow: 6.0 (Earthworm LC50)
+Maximum LogKow: 6.4 (Green Algae EC50)
+Maximum LogKow: 8.0 (ChV)
+ 
+Phenols:
+-------
+Maximum LogKow: 7.0 (Fish 96-hr LC50, Daphnid LC50)
+Maximum LogKow: 6.4 (Earthworm, Lemna)
+Maximum LogKow: 7.0 (Green Algae EC50
+Maximum LogKow: 8.0 (ChV)
+Maximum LogKow: 5.0 (Fish (SW) 96-hr LC50, Mysid)
+ 
+Baseline Toxicity SAR Limitations:
+---------------------------------
+Maximum LogKow: 5.0 (Fish 96-hr LC50; Daphnid LC50)
+Maximum LogKow: 6.4 (Green Algae EC50)
+Maximum LogKow: 8.0 (ChV)
+ 
+
+
+
+
+
+MPBPWINMPBPWIN (v1.43) Program Results:
+===============================
+SMILES : CC(=O)Oc2ccccc2C(=O)OCc1ccccc1
+CHEM   : 
+MOL FOR: C16 H14 O4 
+MOL WT : 270.29
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  352.64 deg C (Adapted Stein and Brown Method)
+
+Melting Point:   16.94 deg C (Adapted Joback Method)
+Melting Point:   92.24 deg C (Gold and Ogle Method)
+Mean Melt Pt :   54.59 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:   29.49 deg C (Weighted Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 352.64 deg C (estimated))
+  (Using MP: 29.49 deg C (estimated))
+    VP:  4.7E-005 mm Hg (Antoine Method)
+      :  0.00626 Pa  (Antoine Method)
+    VP:  0.000104 mm Hg (Modified Grain Method)
+      :  0.0139 Pa  (Modified Grain Method)
+    VP:  0.000205 mm Hg (Mackay Method)
+      :  0.0274 Pa  (Mackay Method)
+  Selected VP:  0.000104 mm Hg (Modified Grain Method)
+             :  0.0139 Pa (Modified Grain Method)
+  Subcooled liquid VP:  0.000114 mm Hg (25 deg C, Mod-Grain method)
+                     :  0.0152 Pa  (25 deg C, Mod-Grain method)
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  1  |  -CH3              |   21.98  |   21.98
+ Group |  1  |  -CH2-             |   24.22  |   24.22
+ Group |  2  |  -COO- (ester)     |   78.85  |  157.70
+ Group |  9  |  CH (aromatic)     |   28.53  |  256.77
+ Group |  3  |  -C (aromatic)     |   30.76  |   92.28
+ Corr  |  1  |  Diester-type      |  -35.00  |  -35.00
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  716.13
+RESULT- corr |  BOILING POINT in deg Kelvin  |  625.80
+             |  BOILING POINT in deg C       |  352.64
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  1  |  -CH3              |   -5.10  |   -5.10
+ Group |  1  |  -CH2-             |   11.27  |   11.27
+ Group |  2  |  -COO- (ester)     |   53.60  |  107.20
+ Group |  9  |  CH (aromatic)     |    8.13  |   73.17
+ Group |  3  |  -C (aromatic)     |   37.02  |  111.06
+ Corr  |  1  |  Diester-type      | -130.00  | -130.00
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  290.10
+             |  MELTING POINT in deg C       |   16.94
+-------------------------------------------------------
+
+
+
+Water Sol from Kow (WSKOW v1.42) Results:
+========================================
+
+          Water Sol: 38.43 mg/L
+
+SMILES : CC(=O)Oc2ccccc2C(=O)OCc1ccccc1
+CHEM   : 
+MOL FOR: C16 H14 O4 
+MOL WT : 270.29
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  3.13 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  3.13
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -3.847
+   Water Solubility at 25 deg C (mg/L):  38.43
+
+
+
+WATERNT Program (v1.01) Results:
+===============================
+
+                  Water Sol (v1.01 est): 28.605 mg/L
+
+SMILES : CC(=O)Oc2ccccc2C(=O)OCc1ccccc1
+CHEM   : 
+MOL FOR: C16 H14 O4 
+MOL WT : 270.29
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  1  |  -CH3    [aliphatic carbon]                |-0.3213   | -0.3213
+ Frag  |  1  |  -CH2-   [aliphatic carbon]                |-0.5370   | -0.5370
+ Frag  |  9  |  Aromatic Carbon  (C-H type)               |-0.3359   | -3.0228
+ Frag  |  1  |  -C(=O)O  [ester, aliphatic attach]        | 0.5757   |  0.5757
+ Frag  |  1  |  -C(=O)O  [ester, aromatic attach]         | 0.7006   |  0.7006
+ Frag  |  3  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -1.6199
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -3.9754
+                              Water Solubility (mg/L) at 25 dec C  =   28.605
+
+
+
+ECOSAR Program (v1.11) Results:
+===============================
+ECOSAR Version 1.11 Results Page
+ 
+SMILES : CC(=O)Oc2ccccc2C(=O)OCc1ccccc1
+CHEM   : 
+CAS Num: 
+ChemID1: 
+MOL FOR: C16 H14 O4 
+MOL WT : 270.29
+Log Kow: 3.133      (EPISuite Kowwin v1.68 Estimate)
+Log Kow:            (User Entered)
+Log Kow:            (PhysProp DB exp value - for comparison only)
+Melt Pt:            (User Entered for Wat Sol estimate)
+Melt Pt:            (deg C, PhysProp DB exp value for Wat Sol estimate)
+Wat Sol: 38.43      (mg/L, EPISuite WSKowwin v1.43 Estimate)
+Wat Sol:            (User Entered)
+Wat Sol:            (PhysProp DB exp value)
+ 
+ 
+--------------------------------------
+Values used to Generate ECOSAR Profile
+--------------------------------------
+Log Kow: 3.133      (EPISuite Kowwin v1.68 Estimate)
+Wat Sol: 38.43      (mg/L, EPISuite WSKowwin v1.43 Estimate)
+ 
+
+
+--------------------------------------
+ECOSAR v1.11 Class-specific Estimations
+--------------------------------------
+Esters
+                                                                    Predicted
+ECOSAR Class                 Organism            Duration  End Pt   mg/L (ppm)
+===========================  ==================  ========  ======   ==========
+Esters                     : Fish                96-hr     LC50        7.877
+Esters                     : Daphnid             48-hr     LC50       14.504
+Esters                     : Green Algae         96-hr     EC50        5.159
+Esters                     : Fish                          ChV         0.467
+Esters                     : Daphnid                       ChV         7.160
+Esters                     : Green Algae                   ChV         1.910
+Esters                     : Fish (SW)           96-hr     LC50       11.180
+Esters                     : Mysid               96-hr     LC50        6.292
+Esters                     : Fish (SW)                     ChV         1.965
+Esters                     : Mysid (SW)                    ChV        46.023 *
+Esters                     : Earthworm           14-day    LC50     1519.885 *
+
+===========================  ==================  ========  ======   ==========
+Neutral Organic SAR        : Fish                96-hr     LC50       21.333
+(Baseline Toxicity)        : Daphnid             48-hr     LC50       13.449
+                           : Green Algae         96-hr     EC50       15.438
+                           : Fish                          ChV         2.359
+                           : Daphnid                       ChV         1.755
+                           : Green Algae                   ChV         5.103
+
+ Note:  * = asterisk designates: Chemical may not be soluble enough to
+        measure this predicted effect. If the effect level exceeds the
+        water solubility by 10X, typically no effects at saturation (NES)
+        are reported.
+ 
+ 
+------------------------------
+Class Specific LogKow Cut-Offs
+------------------------------
+If the log Kow of the chemical is greater than the endpoint specific cut-offs
+presented below, then no effects at saturation are expected for those endpoints.
+ 
+Esters:
+------
+Maximum LogKow: 5.0 (Fish 96-hr LC50; Daphnid LC50, Mysid LC50)
+Maximum LogKow: 6.0 (Earthworm LC50)
+Maximum LogKow: 6.4 (Green Algae EC50)
+Maximum LogKow: 8.0 (ChV)
+ 
+Baseline Toxicity SAR Limitations:
+---------------------------------
+Maximum LogKow: 5.0 (Fish 96-hr LC50; Daphnid LC50)
+Maximum LogKow: 6.4 (Green Algae EC50)
+Maximum LogKow: 8.0 (ChV)
+ 
+
+
+
+
+
+MPBPWINMPBPWIN (v1.43) Program Results:
+===============================
+SMILES : CC(=O)Oc1ccccc1C(=O)O
+CHEM   : 
+MOL FOR: C9 H8 O4 
+MOL WT : 180.16
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  315.88 deg C (Adapted Stein and Brown Method)
+
+Melting Point:  159.90 deg C (Adapted Joback Method)
+Melting Point:   70.78 deg C (Gold and Ogle Method)
+Mean Melt Pt :  115.34 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:   93.06 deg C (Weighted Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 315.88 deg C (estimated))
+  (Using MP: 93.06 deg C (estimated))
+    VP:  0.000125 mm Hg (Antoine Method)
+      :  0.0167 Pa  (Antoine Method)
+    VP:  0.000184 mm Hg (Modified Grain Method)
+      :  0.0245 Pa  (Modified Grain Method)
+    VP:  0.000341 mm Hg (Mackay Method)
+      :  0.0454 Pa  (Mackay Method)
+  Selected VP:  0.000184 mm Hg (Modified Grain Method)
+             :  0.0245 Pa (Modified Grain Method)
+  Subcooled liquid VP:  0.000837 mm Hg (25 deg C, Mod-Grain method)
+                     :  0.112 Pa  (25 deg C, Mod-Grain method)
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  1  |  -CH3              |   21.98  |   21.98
+ Group |  1  |  -COOH (acid)      |  169.83  |  169.83
+ Group |  1  |  -COO- (ester)     |   78.85  |   78.85
+ Group |  4  |  CH (aromatic)     |   28.53  |  114.12
+ Group |  2  |  -C (aromatic)     |   30.76  |   61.52
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  644.48
+RESULT- corr |  BOILING POINT in deg Kelvin  |  589.04
+             |  BOILING POINT in deg C       |  315.88
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  1  |  -CH3              |   -5.10  |   -5.10
+ Group |  1  |  -COOH (acid)      |  155.50  |  155.50
+ Group |  1  |  -COO- (ester)     |   53.60  |   53.60
+ Group |  4  |  CH (aromatic)     |    8.13  |   32.52
+ Group |  2  |  -C (aromatic)     |   37.02  |   74.04
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  433.06
+             |  MELTING POINT in deg C       |  159.90
+-------------------------------------------------------
+
+
+
+Water Sol from Kow (WSKOW v1.42) Results:
+========================================
+
+          Water Sol: 5973 mg/L
+
+SMILES : CC(=O)Oc1ccccc1C(=O)O
+CHEM   : 
+MOL FOR: C9 H8 O4 
+MOL WT : 180.16
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  1.13 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  1.13
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       Acid, aromatic        0.000
+
+   Log Water Solubility  (in moles/L) :  -1.479
+   Water Solubility at 25 deg C (mg/L):  5973
+
+
+
+WATERNT Program (v1.01) Results:
+===============================
+
+                  Water Sol (v1.01 est): 11196 mg/L
+
+SMILES : CC(=O)Oc1ccccc1C(=O)O
+CHEM   : 
+MOL FOR: C9 H8 O4 
+MOL WT : 180.16
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  1  |  -CH3    [aliphatic carbon]                |-0.3213   | -0.3213
+ Frag  |  4  |  Aromatic Carbon  (C-H type)               |-0.3359   | -1.3435
+ Frag  |  1  |  -COOH   [acid, aromatic attach]           | 0.0568   |  0.0568
+ Frag  |  1  |  -C(=O)O  [ester, aliphatic attach]        | 0.5757   |  0.5757
+ Frag  |  2  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -1.0799
+ Factor|  1  |  Ring reaction ->   ortho to aromatic acid | 0.6563   |  0.6563
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -1.2066
+                              Water Solubility (mg/L) at 25 dec C  =    11196
+
+
+
+ECOSAR Program (v1.11) Results:
+===============================
+ECOSAR Version 1.11 Results Page
+ 
+SMILES : CC(=O)Oc1ccccc1C(=O)O
+CHEM   : 
+CAS Num: 
+ChemID1: 
+MOL FOR: C9 H8 O4 
+MOL WT : 180.16
+Log Kow: 1.129      (EPISuite Kowwin v1.68 Estimate)
+Log Kow:            (User Entered)
+Log Kow: 1.19       (PhysProp DB exp value - for comparison only)
+Melt Pt:            (User Entered for Wat Sol estimate)
+Melt Pt:            (deg C, PhysProp DB exp value for Wat Sol estimate)
+Wat Sol: 5295       (mg/L, EPISuite WSKowwin v1.43 Estimate)
+Wat Sol:            (User Entered)
+Wat Sol: 4600       (mg/L, PhysProp DB exp value)
+ 
+ 
+--------------------------------------
+Values used to Generate ECOSAR Profile
+--------------------------------------
+Log Kow: 1.129      (EPISuite Kowwin v1.68 Estimate)
+Wat Sol: 4600       (mg/L, PhysProp DB exp value)
+ 
+
+
+--------------------------------------
+ECOSAR v1.11 Class-specific Estimations
+--------------------------------------
+Esters-acid
+                                                                    Predicted
+ECOSAR Class                 Organism            Duration  End Pt   mg/L (ppm)
+===========================  ==================  ========  ======   ==========
+--> Acid moeity found: Predicted values multiplied by 10
+
+Esters-acid                : Fish                96-hr     LC50      777.322
+Esters-acid                : Daphnid             48-hr     LC50     1773.849
+Esters-acid                : Green Algae         96-hr     EC50      866.687
+Esters-acid                : Fish                          ChV        70.204
+Esters-acid                : Daphnid                       ChV      1558.268
+Esters-acid                : Green Algae                   ChV       167.421
+Esters-acid                : Fish (SW)           96-hr     LC50     1247.320
+Esters-acid                : Mysid               96-hr     LC50     1884.673
+Esters-acid                : Fish (SW)                     ChV       152.842
+Esters-acid                : Mysid (SW)                    ChV     8.19e+005 *
+Esters-acid                : Earthworm           14-day    LC50    44850.684 *
+
+===========================  ==================  ========  ======   ==========
+Neutral Organic SAR        : Fish                96-hr     LC50      896.967
+(Baseline Toxicity)        : Daphnid             48-hr     LC50      469.935
+                           : Green Algae         96-hr     EC50      251.001
+                           : Fish                          ChV        79.738
+                           : Daphnid                       ChV        36.635
+                           : Green Algae                   ChV        54.950
+
+ Note:  * = asterisk designates: Chemical may not be soluble enough to
+        measure this predicted effect. If the effect level exceeds the
+        water solubility by 10X, typically no effects at saturation (NES)
+        are reported.
+ 
+ 
+------------------------------
+Class Specific LogKow Cut-Offs
+------------------------------
+If the log Kow of the chemical is greater than the endpoint specific cut-offs
+presented below, then no effects at saturation are expected for those endpoints.
+ 
+Esters:
+------
+Maximum LogKow: 5.0 (Fish 96-hr LC50; Daphnid LC50, Mysid LC50)
+Maximum LogKow: 6.0 (Earthworm LC50)
+Maximum LogKow: 6.4 (Green Algae EC50)
+Maximum LogKow: 8.0 (ChV)
+ 
+Baseline Toxicity SAR Limitations:
+---------------------------------
+Maximum LogKow: 5.0 (Fish 96-hr LC50; Daphnid LC50)
+Maximum LogKow: 6.4 (Green Algae EC50)
+Maximum LogKow: 8.0 (ChV)
+ 
+
+
+
+

@@ -1,0 +1,1001 @@
+MPBPWINMPBPWIN (v1.43) Program Results:
+===============================
+SMILES : Nc1ccccc1S
+CHEM   : 
+MOL FOR: C6 H7 N1 S1 
+MOL WT : 125.19
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  246.98 deg C (Adapted Stein and Brown Method)
+
+Melting Point:   42.88 deg C (Adapted Joback Method)
+Melting Point:   30.55 deg C (Gold and Ogle Method)
+Mean Melt Pt :   36.72 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:   36.72 deg C (Mean Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 246.98 deg C (estimated))
+  (Using MP: 36.72 deg C (estimated))
+    VP:  0.0258 mm Hg (Antoine Method)
+      :  3.44 Pa  (Antoine Method)
+    VP:  0.0244 mm Hg (Modified Grain Method)
+      :  3.25 Pa  (Modified Grain Method)
+    VP:  0.0418 mm Hg (Mackay Method)
+      :  5.57 Pa  (Mackay Method)
+  Selected VP:  0.0244 mm Hg (Modified Grain Method)
+             :  3.25 Pa (Modified Grain Method)
+  Subcooled liquid VP:  0.0311 mm Hg (25 deg C, Mod-Grain method)
+                     :  4.14 Pa  (25 deg C, Mod-Grain method)
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  CH (aromatic)     |   28.53  |  114.12
+ Group |  2  |  -C (aromatic)     |   30.76  |   61.52
+ Group |  1  |  -NH2 (to arom)    |   86.63  |   86.63
+ Group |  1  |  -SH (to aromat)   |   77.49  |   77.49
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  537.94
+RESULT- corr |  BOILING POINT in deg Kelvin  |  520.14
+             |  BOILING POINT in deg C       |  246.98
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  CH (aromatic)     |    8.13  |   32.52
+ Group |  2  |  -C (aromatic)     |   37.02  |   74.04
+ Group |  1  |  -NH2 (to arom)    |   66.89  |   66.89
+ Group |  1  |  -SH (to aromat)   |   20.09  |   20.09
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  316.04
+             |  MELTING POINT in deg C       |   42.88
+-------------------------------------------------------
+
+
+
+Water Sol from Kow (WSKOW v1.42) Results:
+========================================
+
+          Water Sol: 2964 mg/L
+
+SMILES : Nc1ccccc1S
+CHEM   : 
+MOL FOR: C6 H7 N1 S1 
+MOL WT : 125.19
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  1.77 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  1.77
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -1.626
+   Water Solubility at 25 deg C (mg/L):  2964
+
+
+
+WATERNT Program (v1.01) Results:
+===============================
+
+                  Water Sol (v1.01 est): 3007.7 mg/L
+
+SMILES : Nc1ccccc1S
+CHEM   : 
+MOL FOR: C6 H7 N1 S1 
+MOL WT : 125.19
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  4  |  Aromatic Carbon  (C-H type)               |-0.3359   | -1.3435
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  | 1.2749   |  1.2749
+ Frag  |  2  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -1.0799
+ Frag  |  1  |  -SH    [thiol, aromatic attach]           |-0.7201   | -0.7201
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -1.6193
+                              Water Solubility (mg/L) at 25 dec C  =   3007.7
+
+
+
+ECOSAR Program (v1.11) Results:
+===============================
+ECOSAR Version 1.11 Results Page
+ 
+SMILES : Nc1ccccc1S
+CHEM   : 
+CAS Num: 
+ChemID1: 
+MOL FOR: C6 H7 N1 S1 
+MOL WT : 125.19
+Log Kow: 1.768      (EPISuite Kowwin v1.68 Estimate)
+Log Kow:            (User Entered)
+Log Kow: 1.43       (PhysProp DB exp value - for comparison only)
+Melt Pt:            (User Entered for Wat Sol estimate)
+Melt Pt:            (deg C, PhysProp DB exp value for Wat Sol estimate)
+Wat Sol: 5767       (mg/L, EPISuite WSKowwin v1.43 Estimate)
+Wat Sol:            (User Entered)
+Wat Sol:            (PhysProp DB exp value)
+ 
+ 
+--------------------------------------
+Values used to Generate ECOSAR Profile
+--------------------------------------
+Log Kow: 1.768      (EPISuite Kowwin v1.68 Estimate)
+Wat Sol: 5767       (mg/L, EPISuite WSKowwin v1.43 Estimate)
+ 
+
+
+--------------------------------------
+ECOSAR v1.11 Class-specific Estimations
+--------------------------------------
+Anilines (Unhindered)
+Thiols and Mercaptans
+                                                                    Predicted
+ECOSAR Class                 Organism            Duration  End Pt   mg/L (ppm)
+===========================  ==================  ========  ======   ==========
+Anilines (Unhindered)      : Fish                96-hr     LC50       25.877
+Anilines (Unhindered)      : Daphnid             48-hr     LC50        0.899
+Anilines (Unhindered)      : Green Algae         96-hr     EC50        1.617
+Anilines (Unhindered)      : Fish                          ChV         0.139
+Anilines (Unhindered)      : Daphnid                       ChV         0.018
+Anilines (Unhindered)      : Green Algae                   ChV         2.881
+
+Thiols and Mercaptans      : Fish                96-hr     LC50        6.633
+Thiols and Mercaptans      : Daphnid             48-hr     LC50        0.686
+Thiols and Mercaptans      : Green Algae         96-hr     EC50        0.467
+Thiols and Mercaptans      : Fish                          ChV         0.799 !
+Thiols and Mercaptans      : Daphnid                       ChV         0.077 !
+Thiols and Mercaptans      : Green Algae                   ChV         0.183
+
+===========================  ==================  ========  ======   ==========
+Neutral Organic SAR        : Fish                96-hr     LC50      165.988
+(Baseline Toxicity)        : Daphnid             48-hr     LC50       92.256
+                           : Green Algae         96-hr     EC50       62.909
+                           : Fish                          ChV        15.821
+                           : Daphnid                       ChV         8.477
+                           : Green Algae                   ChV        15.709
+
+ Note:  * = asterisk designates: Chemical may not be soluble enough to
+        measure this predicted effect. If the effect level exceeds the
+        water solubility by 10X, typically no effects at saturation (NES)
+        are reported.
+ 
+ NOTE:  ! = exclamation designates: The toxicity value was estimated through
+            application of acute-to-chronic ratios per methods outlined in
+            the ECOSAR Methodology Document provided in the ECOSAR Help Menu.
+ 
+ 
+------------------------------
+Class Specific LogKow Cut-Offs
+------------------------------
+If the log Kow of the chemical is greater than the endpoint specific cut-offs
+presented below, then no effects at saturation are expected for those endpoints.
+ 
+Anilines (Unhindered):
+---------------------
+Maximum LogKow: 6.0 (Fish 96-hr LC50)
+Maximum LogKow: >3 (Daphnid 48-h LC50)
+Maximum LogKow: >4 (Green Algae 96-hr EC50 and ChV)
+Maximum LogKow: >4.3 (Fish ChV)
+Maximum LogKow: >2.4 (Daphnid ChV)
+ 
+Thiols and Mercaptans:
+---------------------
+Maximum LogKow: 6.5 (Fish 96-hr LC50)
+Maximum LogKow: 5.0 (Daphnid LC50)
+Maximum LogKow: 6.4 (Green Algae EC50
+Maximum LogKow: 8.0 (ChV)
+ 
+Baseline Toxicity SAR Limitations:
+---------------------------------
+Maximum LogKow: 5.0 (Fish 96-hr LC50; Daphnid LC50)
+Maximum LogKow: 6.4 (Green Algae EC50)
+Maximum LogKow: 8.0 (ChV)
+ 
+
+
+
+
+
+MPBPWINMPBPWIN (v1.43) Program Results:
+===============================
+SMILES : CLCCNCCCL
+CHEM   : 
+MOL FOR: C4 H9 CL2 N1 
+MOL WT : 142.03
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  190.23 deg C (Adapted Stein and Brown Method)
+
+Melting Point:  -25.82 deg C (Adapted Joback Method)
+Melting Point:   -2.58 deg C (Gold and Ogle Method)
+Mean Melt Pt :  -14.20 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:  -14.20 deg C (Mean Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 190.23 deg C (estimated))
+  (MP not used for liquids)
+    VP:  0.638 mm Hg (Antoine Method)
+      :  85 Pa  (Antoine Method)
+    VP:  0.533 mm Hg (Modified Grain Method)
+      :  71.1 Pa  (Modified Grain Method)
+    VP:  0.848 mm Hg (Mackay Method)
+      :  113 Pa  (Mackay Method)
+  Selected VP:  0.585 mm Hg (Mean of Antoine & Grain methods)
+             :  78.1 Pa  (Mean of Antoine & Grain methods)
+
+
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  -CH2-             |   24.22  |   96.88
+ Group |  1  |  >NH (nonring)     |   45.28  |   45.28
+ Group |  2  |  -Cl (primary)     |   62.63  |  125.26
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  465.60
+RESULT- corr |  BOILING POINT in deg Kelvin  |  463.39
+             |  BOILING POINT in deg C       |  190.23
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  -CH2-             |   11.27  |   45.08
+ Group |  1  |  >NH (nonring)     |   52.66  |   52.66
+ Group |  2  |  -Cl (primary)     |   13.55  |   27.10
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  247.34
+             |  MELTING POINT in deg C       |  -25.82
+-------------------------------------------------------
+
+
+
+Water Sol from Kow (WSKOW v1.42) Results:
+========================================
+
+          Water Sol: 2.122e+005 mg/L
+
+SMILES : CLCCNCCCL
+CHEM   : 
+MOL FOR: C4 H9 CL2 N1 
+MOL WT : 142.03
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  0.70 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  0.70
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       Amine, aliphatic      1.008
+
+   Log Water Solubility  (in moles/L) :  0.174
+   Water Solubility at 25 deg C (mg/L):  2.122e+005
+
+
+
+WATERNT Program (v1.01) Results:
+===============================
+
+                  Water Sol (v1.01 est): 65286 mg/L
+
+SMILES : CLCCNCCCL
+CHEM   : 
+MOL FOR: C4 H9 CL2 N1 
+MOL WT : 142.03
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  4  |  -CH2-   [aliphatic carbon]                |-0.5370   | -2.1481
+ Frag  |  1  |  -NH-    [aliphatic attach]                | 2.1357   |  2.1357
+ Frag  |  2  |  -CL     [chlorine, aliphatic attach]      |-0.2872   | -0.5744
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -0.3376
+                              Water Solubility (mg/L) at 25 dec C  =    65286
+
+
+
+ECOSAR Program (v1.11) Results:
+===============================
+ECOSAR Version 1.11 Results Page
+ 
+SMILES : CLCCNCCCL
+CHEM   : 
+CAS Num: 
+ChemID1: 
+MOL FOR: C4 H9 CL2 N1 
+MOL WT : 142.03
+Log Kow: 0.698      (EPISuite Kowwin v1.68 Estimate)
+Log Kow:            (User Entered)
+Log Kow:            (PhysProp DB exp value - for comparison only)
+Melt Pt:            (User Entered for Wat Sol estimate)
+Melt Pt:            (deg C, PhysProp DB exp value for Wat Sol estimate)
+Wat Sol: 2.122E+005 (mg/L, EPISuite WSKowwin v1.43 Estimate)
+Wat Sol:            (User Entered)
+Wat Sol:            (PhysProp DB exp value)
+ 
+ 
+--------------------------------------
+Values used to Generate ECOSAR Profile
+--------------------------------------
+Log Kow: 0.698      (EPISuite Kowwin v1.68 Estimate)
+Wat Sol: 2.122E+005 (mg/L, EPISuite WSKowwin v1.43 Estimate)
+ 
+
+
+--------------------------------------
+ECOSAR v1.11 Class-specific Estimations
+--------------------------------------
+Aliphatic Amines
+                                                                    Predicted
+ECOSAR Class                 Organism            Duration  End Pt   mg/L (ppm)
+===========================  ==================  ========  ======   ==========
+Aliphatic Amines           : Fish                96-hr     LC50      195.683
+Aliphatic Amines           : Daphnid             48-hr     LC50       20.049
+Aliphatic Amines           : Green Algae         96-hr     EC50       22.320
+Aliphatic Amines           : Fish                          ChV        18.076
+Aliphatic Amines           : Daphnid                       ChV         1.421
+Aliphatic Amines           : Green Algae                   ChV         6.643
+
+===========================  ==================  ========  ======   ==========
+Neutral Organic SAR        : Fish                96-hr     LC50     1724.498
+(Baseline Toxicity)        : Daphnid             48-hr     LC50      868.233
+                           : Green Algae         96-hr     EC50      393.368
+                           : Fish                          ChV       146.271
+                           : Daphnid                       ChV        60.588
+                           : Green Algae                   ChV        78.812
+
+ Note:  * = asterisk designates: Chemical may not be soluble enough to
+        measure this predicted effect. If the effect level exceeds the
+        water solubility by 10X, typically no effects at saturation (NES)
+        are reported.
+ 
+ 
+------------------------------
+Class Specific LogKow Cut-Offs
+------------------------------
+If the log Kow of the chemical is greater than the endpoint specific cut-offs
+presented below, then no effects at saturation are expected for those endpoints.
+ 
+Aliphatic Amines:
+----------------
+Maximum LogKow: 6.0 (Fish, Mysid LC50)
+Maximum LogKow: 5.0 (Daphnid LC50)
+Maximum LogKow: 7.0 (Green Algae EC50)
+Maximum LogKow: 8.0 (Fish, Daphnid ChV)
+Maximum LogKow: 7.0 (Green Algae ChV)
+ 
+Baseline Toxicity SAR Limitations:
+---------------------------------
+Maximum LogKow: 5.0 (Fish 96-hr LC50; Daphnid LC50)
+Maximum LogKow: 6.4 (Green Algae EC50)
+Maximum LogKow: 8.0 (ChV)
+ 
+
+
+
+
+
+MPBPWINMPBPWIN (v1.43) Program Results:
+===============================
+SMILES : Sc2ccccc2N1CCNCC1
+CHEM   : 
+MOL FOR: C10 H14 N2 S1 
+MOL WT : 194.30
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  321.92 deg C (Adapted Stein and Brown Method)
+
+Melting Point:  193.50 deg C (Adapted Joback Method)
+Melting Point:   74.30 deg C (Gold and Ogle Method)
+Mean Melt Pt :  133.90 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:  104.10 deg C (Weighted Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 321.92 deg C (estimated))
+  (Using MP: 104.10 deg C (estimated))
+    VP:  6.55E-005 mm Hg (Antoine Method)
+      :  0.00873 Pa  (Antoine Method)
+    VP:  0.000102 mm Hg (Modified Grain Method)
+      :  0.0136 Pa  (Modified Grain Method)
+    VP:  0.000193 mm Hg (Mackay Method)
+      :  0.0257 Pa  (Mackay Method)
+  Selected VP:  0.000102 mm Hg (Modified Grain Method)
+             :  0.0136 Pa (Modified Grain Method)
+  Subcooled liquid VP:  0.000605 mm Hg (25 deg C, Mod-Grain method)
+                     :  0.0806 Pa  (25 deg C, Mod-Grain method)
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  -CH2- (ring)      |   26.44  |  105.76
+ Group |  1  |  >NH   (ring)      |   65.50  |   65.50
+ Group |  4  |  CH (aromatic)     |   28.53  |  114.12
+ Group |  2  |  -C (aromatic)     |   30.76  |   61.52
+ Group |  1  |  >N- (ring)        |   32.77  |   32.77
+ Group |  1  |  -SH (to aromat)   |   77.49  |   77.49
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  655.34
+RESULT- corr |  BOILING POINT in deg Kelvin  |  595.08
+             |  BOILING POINT in deg C       |  321.92
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  -CH2- (ring)      |    7.75  |   31.00
+ Group |  1  |  >NH   (ring)      |  101.51  |  101.51
+ Group |  4  |  CH (aromatic)     |    8.13  |   32.52
+ Group |  2  |  -C (aromatic)     |   37.02  |   74.04
+ Group |  1  |  >N- (ring)        |   85.00  |   85.00
+ Group |  1  |  -SH (to aromat)   |   20.09  |   20.09
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  466.66
+             |  MELTING POINT in deg C       |  193.50
+-------------------------------------------------------
+
+
+
+Water Sol from Kow (WSKOW v1.42) Results:
+========================================
+
+          Water Sol: 5859 mg/L
+
+SMILES : Sc2ccccc2N1CCNCC1
+CHEM   : 
+MOL FOR: C10 H14 N2 S1 
+MOL WT : 194.30
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  2.24 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  2.24
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       Amine, aliphatic      1.008
+
+   Log Water Solubility  (in moles/L) :  -1.521
+   Water Solubility at 25 deg C (mg/L):  5859
+
+
+
+WATERNT Program (v1.01) Results:
+===============================
+
+                  Water Sol (v1.01 est): 30303 mg/L
+
+SMILES : Sc2ccccc2N1CCNCC1
+CHEM   : 
+MOL FOR: C10 H14 N2 S1 
+MOL WT : 194.30
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  1  |  -NH-    [aliphatic attach]                | 2.1357   |  2.1357
+ Frag  |  4  |  Aromatic Carbon  (C-H type)               |-0.3359   | -1.3435
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  | 1.2749   |  1.2749
+ Frag  |  2  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -1.0799
+ Frag  |  1  |  -SH    [thiol, aromatic attach]           |-0.7201   | -0.7201
+ Frag  |  4  |  -CH2-  [aliphatic carbon, cyclic]         |-0.3308   | -1.3233
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -0.8070
+                              Water Solubility (mg/L) at 25 dec C  =    30303
+
+
+
+ECOSAR Program (v1.11) Results:
+===============================
+ECOSAR Version 1.11 Results Page
+ 
+SMILES : Sc2ccccc2N1CCNCC1
+CHEM   : 
+CAS Num: 
+ChemID1: 
+MOL FOR: C10 H14 N2 S1 
+MOL WT : 194.30
+Log Kow: 2.237      (EPISuite Kowwin v1.68 Estimate)
+Log Kow:            (User Entered)
+Log Kow:            (PhysProp DB exp value - for comparison only)
+Melt Pt:            (User Entered for Wat Sol estimate)
+Melt Pt:            (deg C, PhysProp DB exp value for Wat Sol estimate)
+Wat Sol: 5859       (mg/L, EPISuite WSKowwin v1.43 Estimate)
+Wat Sol:            (User Entered)
+Wat Sol:            (PhysProp DB exp value)
+ 
+ 
+--------------------------------------
+Values used to Generate ECOSAR Profile
+--------------------------------------
+Log Kow: 2.237      (EPISuite Kowwin v1.68 Estimate)
+Wat Sol: 5859       (mg/L, EPISuite WSKowwin v1.43 Estimate)
+ 
+
+
+--------------------------------------
+ECOSAR v1.11 Class-specific Estimations
+--------------------------------------
+Aliphatic Amines
+Thiols and Mercaptans
+                                                                    Predicted
+ECOSAR Class                 Organism            Duration  End Pt   mg/L (ppm)
+===========================  ==================  ========  ======   ==========
+Aliphatic Amines           : Fish                96-hr     LC50       26.089
+Aliphatic Amines           : Daphnid             48-hr     LC50        3.197
+Aliphatic Amines           : Green Algae         96-hr     EC50        2.498
+Aliphatic Amines           : Fish                          ChV         1.397
+Aliphatic Amines           : Daphnid                       ChV         0.270
+Aliphatic Amines           : Green Algae                   ChV         0.846
+
+Thiols and Mercaptans      : Fish                96-hr     LC50        4.901
+Thiols and Mercaptans      : Daphnid             48-hr     LC50        0.693
+Thiols and Mercaptans      : Green Algae         96-hr     EC50        0.490
+Thiols and Mercaptans      : Fish                          ChV         0.620 !
+Thiols and Mercaptans      : Daphnid                       ChV         0.076 !
+Thiols and Mercaptans      : Green Algae                   ChV         0.207
+
+===========================  ==================  ========  ======   ==========
+Neutral Organic SAR        : Fish                96-hr     LC50       97.833
+(Baseline Toxicity)        : Daphnid             48-hr     LC50       56.777
+                           : Green Algae         96-hr     EC50       46.294
+                           : Fish                          ChV         9.813
+                           : Daphnid                       ChV         5.884
+                           : Green Algae                   ChV        12.728
+
+ Note:  * = asterisk designates: Chemical may not be soluble enough to
+        measure this predicted effect. If the effect level exceeds the
+        water solubility by 10X, typically no effects at saturation (NES)
+        are reported.
+ 
+ NOTE:  ! = exclamation designates: The toxicity value was estimated through
+            application of acute-to-chronic ratios per methods outlined in
+            the ECOSAR Methodology Document provided in the ECOSAR Help Menu.
+ 
+ 
+------------------------------
+Class Specific LogKow Cut-Offs
+------------------------------
+If the log Kow of the chemical is greater than the endpoint specific cut-offs
+presented below, then no effects at saturation are expected for those endpoints.
+ 
+Aliphatic Amines:
+----------------
+Maximum LogKow: 6.0 (Fish, Mysid LC50)
+Maximum LogKow: 5.0 (Daphnid LC50)
+Maximum LogKow: 7.0 (Green Algae EC50)
+Maximum LogKow: 8.0 (Fish, Daphnid ChV)
+Maximum LogKow: 7.0 (Green Algae ChV)
+ 
+Thiols and Mercaptans:
+---------------------
+Maximum LogKow: 6.5 (Fish 96-hr LC50)
+Maximum LogKow: 5.0 (Daphnid LC50)
+Maximum LogKow: 6.4 (Green Algae EC50
+Maximum LogKow: 8.0 (ChV)
+ 
+Baseline Toxicity SAR Limitations:
+---------------------------------
+Maximum LogKow: 5.0 (Fish 96-hr LC50; Daphnid LC50)
+Maximum LogKow: 6.4 (Green Algae EC50)
+Maximum LogKow: 8.0 (ChV)
+ 
+
+
+
+
+
+MPBPWINMPBPWIN (v1.43) Program Results:
+===============================
+SMILES : Cc1ccc(N)c(C)c1
+CHEM   : 
+MOL FOR: C8 H11 N1 
+MOL WT : 121.18
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  223.42 deg C (Adapted Stein and Brown Method)
+
+Melting Point:   41.48 deg C (Adapted Joback Method)
+Melting Point:   16.79 deg C (Gold and Ogle Method)
+Mean Melt Pt :   29.14 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:   29.14 deg C (Mean Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 223.42 deg C (estimated))
+  (Using MP: 29.14 deg C (estimated))
+    VP:  0.108 mm Hg (Antoine Method)
+      :  14.3 Pa  (Antoine Method)
+    VP:  0.0944 mm Hg (Modified Grain Method)
+      :  12.6 Pa  (Modified Grain Method)
+    VP:  0.158 mm Hg (Mackay Method)
+      :  21.1 Pa  (Mackay Method)
+  Selected VP:  0.0944 mm Hg (Modified Grain Method)
+             :  12.6 Pa (Modified Grain Method)
+  Subcooled liquid VP:  0.103 mm Hg (25 deg C, Mod-Grain method)
+                     :  13.7 Pa  (25 deg C, Mod-Grain method)
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   21.98  |   43.96
+ Group |  3  |  CH (aromatic)     |   28.53  |   85.59
+ Group |  3  |  -C (aromatic)     |   30.76  |   92.28
+ Group |  1  |  -NH2 (to arom)    |   86.63  |   86.63
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  506.64
+RESULT- corr |  BOILING POINT in deg Kelvin  |  496.58
+             |  BOILING POINT in deg C       |  223.42
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   -5.10  |  -10.20
+ Group |  3  |  CH (aromatic)     |    8.13  |   24.39
+ Group |  3  |  -C (aromatic)     |   37.02  |  111.06
+ Group |  1  |  -NH2 (to arom)    |   66.89  |   66.89
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  314.64
+             |  MELTING POINT in deg C       |   41.48
+-------------------------------------------------------
+
+
+
+Water Sol from Kow (WSKOW v1.42) Results:
+========================================
+
+          Water Sol: 1392 mg/L
+
+SMILES : Cc1ccc(N)c(C)c1
+CHEM   : 
+MOL FOR: C8 H11 N1 
+MOL WT : 121.18
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  2.17 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  2.17
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -1.940
+   Water Solubility at 25 deg C (mg/L):  1392
+
+
+
+WATERNT Program (v1.01) Results:
+===============================
+
+                  Water Sol (v1.01 est): 2175.5 mg/L
+
+SMILES : Cc1ccc(N)c(C)c1
+CHEM   : 
+MOL FOR: C8 H11 N1 
+MOL WT : 121.18
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                |-0.3213   | -0.6425
+ Frag  |  3  |  Aromatic Carbon  (C-H type)               |-0.3359   | -1.0076
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  | 1.2749   |  1.2749
+ Frag  |  3  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -1.6199
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -1.7459
+                              Water Solubility (mg/L) at 25 dec C  =   2175.5
+
+
+
+ECOSAR Program (v1.11) Results:
+===============================
+ECOSAR Version 1.11 Results Page
+ 
+SMILES : Cc1ccc(N)c(C)c1
+CHEM   : 
+CAS Num: 
+ChemID1: 
+MOL FOR: C8 H11 N1 
+MOL WT : 121.18
+Log Kow: 2.171      (EPISuite Kowwin v1.68 Estimate)
+Log Kow:            (User Entered)
+Log Kow: 1.68       (PhysProp DB exp value - for comparison only)
+Melt Pt:            (User Entered for Wat Sol estimate)
+Melt Pt:            (deg C, PhysProp DB exp value for Wat Sol estimate)
+Wat Sol: 3652       (mg/L, EPISuite WSKowwin v1.43 Estimate)
+Wat Sol:            (User Entered)
+Wat Sol:            (PhysProp DB exp value)
+ 
+ 
+--------------------------------------
+Values used to Generate ECOSAR Profile
+--------------------------------------
+Log Kow: 2.171      (EPISuite Kowwin v1.68 Estimate)
+Wat Sol: 3652       (mg/L, EPISuite WSKowwin v1.43 Estimate)
+ 
+
+
+--------------------------------------
+ECOSAR v1.11 Class-specific Estimations
+--------------------------------------
+Anilines (Hindered)
+                                                                    Predicted
+ECOSAR Class                 Organism            Duration  End Pt   mg/L (ppm)
+===========================  ==================  ========  ======   ==========
+Anilines (Hindered)        : Fish                96-hr     LC50       37.150
+Anilines (Hindered)        : Daphnid             48-hr     LC50       10.941
+Anilines (Hindered)        : Green Algae         96-hr     EC50       36.942
+Anilines (Hindered)        : Fish                          ChV         1.573 !
+Anilines (Hindered)        : Daphnid                       ChV         1.318 !
+Anilines (Hindered)        : Green Algae                   ChV        20.738
+
+===========================  ==================  ========  ======   ==========
+Neutral Organic SAR        : Fish                96-hr     LC50       69.956
+(Baseline Toxicity)        : Daphnid             48-hr     LC50       40.352
+                           : Green Algae         96-hr     EC50       32.081
+                           : Fish                          ChV         6.966
+                           : Daphnid                       ChV         4.112
+                           : Green Algae                   ChV         8.701
+
+ Note:  * = asterisk designates: Chemical may not be soluble enough to
+        measure this predicted effect. If the effect level exceeds the
+        water solubility by 10X, typically no effects at saturation (NES)
+        are reported.
+ 
+ NOTE:  ! = exclamation designates: The toxicity value was estimated through
+            application of acute-to-chronic ratios per methods outlined in
+            the ECOSAR Methodology Document provided in the ECOSAR Help Menu.
+ 
+ 
+------------------------------
+Class Specific LogKow Cut-Offs
+------------------------------
+If the log Kow of the chemical is greater than the endpoint specific cut-offs
+presented below, then no effects at saturation are expected for those endpoints.
+ 
+Anilines (Hindered):
+-------------------
+Maximum LogKow: 5.0 (LC50)
+Maximum LogKow: 6.4 (EC50)
+Maximum LogKow: 8.0 (ChV)
+ 
+Baseline Toxicity SAR Limitations:
+---------------------------------
+Maximum LogKow: 5.0 (Fish 96-hr LC50; Daphnid LC50)
+Maximum LogKow: 6.4 (Green Algae EC50)
+Maximum LogKow: 8.0 (ChV)
+ 
+
+
+
+
+
+MPBPWINMPBPWIN (v1.43) Program Results:
+===============================
+SMILES : Cc1ccc(Sc3ccccc3N2CCNCC2)c(C)c1
+CHEM   : 
+MOL FOR: C18 H22 N2 S1 
+MOL WT : 298.45
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  425.93 deg C (Adapted Stein and Brown Method)
+
+Melting Point:  333.06 deg C (Adapted Joback Method)
+Melting Point:  135.04 deg C (Gold and Ogle Method)
+Mean Melt Pt :  234.05 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:  174.64 deg C (Weighted Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 425.93 deg C (estimated))
+  (Using MP: 174.64 deg C (estimated))
+    VP:  6.74E-009 mm Hg (Antoine Method)
+      :  8.99E-007 Pa  (Antoine Method)
+    VP:  5.43E-008 mm Hg (Modified Grain Method)
+      :  7.24E-006 Pa  (Modified Grain Method)
+    VP:  1.33E-007 mm Hg (Mackay Method)
+      :  1.77E-005 Pa  (Mackay Method)
+  Selected VP:  5.43E-008 mm Hg (Modified Grain Method)
+             :  7.24E-006 Pa (Modified Grain Method)
+  Subcooled liquid VP:  1.93E-006 mm Hg (25 deg C, Mod-Grain method)
+                     :  0.000258 Pa  (25 deg C, Mod-Grain method)
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   21.98  |   43.96
+ Group |  4  |  -CH2- (ring)      |   26.44  |  105.76
+ Group |  1  |  >NH   (ring)      |   65.50  |   65.50
+ Group |  1  |  -S- (nonring)     |   69.42  |   69.42
+ Group |  7  |  CH (aromatic)     |   28.53  |  199.71
+ Group |  5  |  -C (aromatic)     |   30.76  |  153.80
+ Group |  1  |  >N- (ring)        |   32.77  |   32.77
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  869.10
+RESULT- corr |  BOILING POINT in deg Kelvin  |  699.09
+             |  BOILING POINT in deg C       |  425.93
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   -5.10  |  -10.20
+ Group |  4  |  -CH2- (ring)      |    7.75  |   31.00
+ Group |  1  |  >NH   (ring)      |  101.51  |  101.51
+ Group |  1  |  -S- (nonring)     |   34.40  |   34.40
+ Group |  7  |  CH (aromatic)     |    8.13  |   56.91
+ Group |  5  |  -C (aromatic)     |   37.02  |  185.10
+ Group |  1  |  >N- (ring)        |   85.00  |   85.00
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  606.22
+             |  MELTING POINT in deg C       |  333.06
+-------------------------------------------------------
+
+
+
+Water Sol from Kow (WSKOW v1.42) Results:
+========================================
+
+          Water Sol: 7.772 mg/L
+
+SMILES : Cc1ccc(Sc3ccccc3N2CCNCC2)c(C)c1
+CHEM   : 
+MOL FOR: C18 H22 N2 S1 
+MOL WT : 298.45
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  4.94 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  4.94
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       Amine, aliphatic      1.008
+
+   Log Water Solubility  (in moles/L) :  -4.584
+   Water Solubility at 25 deg C (mg/L):  7.772
+
+
+
+WATERNT Program (v1.01) Results:
+===============================
+
+                  Water Sol (v1.01 est): 68.048 mg/L
+
+SMILES : Cc1ccc(Sc3ccccc3N2CCNCC2)c(C)c1
+CHEM   : 
+MOL FOR: C18 H22 N2 S1 
+MOL WT : 298.45
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                |-0.3213   | -0.6425
+ Frag  |  1  |  -NH-    [aliphatic attach]                | 2.1357   |  2.1357
+ Frag  |  7  |  Aromatic Carbon  (C-H type)               |-0.3359   | -2.3510
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  | 1.2749   |  1.2749
+ Frag  |  5  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -2.6998
+ Frag  |  1  |  -S-   [aliphatic S, two aromatic attach]  |-0.2852   | -0.2852
+ Frag  |  4  |  -CH2-  [aliphatic carbon, cyclic]         |-0.3308   | -1.3233
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -3.6421
+                              Water Solubility (mg/L) at 25 dec C  =   68.048
+
+
+
+ECOSAR Program (v1.11) Results:
+===============================
+ECOSAR Version 1.11 Results Page
+ 
+SMILES : Cc1ccc(Sc3ccccc3N2CCNCC2)c(C)c1
+CHEM   : 
+CAS Num: 
+ChemID1: 
+MOL FOR: C18 H22 N2 S1 
+MOL WT : 298.45
+Log Kow: 4.936      (EPISuite Kowwin v1.68 Estimate)
+Log Kow:            (User Entered)
+Log Kow:            (PhysProp DB exp value - for comparison only)
+Melt Pt:            (User Entered for Wat Sol estimate)
+Melt Pt:            (deg C, PhysProp DB exp value for Wat Sol estimate)
+Wat Sol: 7.772      (mg/L, EPISuite WSKowwin v1.43 Estimate)
+Wat Sol:            (User Entered)
+Wat Sol:            (PhysProp DB exp value)
+ 
+ 
+--------------------------------------
+Values used to Generate ECOSAR Profile
+--------------------------------------
+Log Kow: 4.936      (EPISuite Kowwin v1.68 Estimate)
+Wat Sol: 7.772      (mg/L, EPISuite WSKowwin v1.43 Estimate)
+ 
+
+
+--------------------------------------
+ECOSAR v1.11 Class-specific Estimations
+--------------------------------------
+Aliphatic Amines
+                                                                    Predicted
+ECOSAR Class                 Organism            Duration  End Pt   mg/L (ppm)
+===========================  ==================  ========  ======   ==========
+Aliphatic Amines           : Fish                96-hr     LC50        0.675
+Aliphatic Amines           : Daphnid             48-hr     LC50        0.113
+Aliphatic Amines           : Green Algae         96-hr     EC50        0.048
+Aliphatic Amines           : Fish                          ChV         0.014
+Aliphatic Amines           : Daphnid                       ChV         0.013
+Aliphatic Amines           : Green Algae                   ChV         0.020
+
+===========================  ==================  ========  ======   ==========
+Neutral Organic SAR        : Fish                96-hr     LC50        0.565
+(Baseline Toxicity)        : Daphnid             48-hr     LC50        0.421
+                           : Green Algae         96-hr     EC50        0.962
+                           : Fish                          ChV         0.076
+                           : Daphnid                       ChV         0.087
+                           : Green Algae                   ChV         0.461
+
+ Note:  * = asterisk designates: Chemical may not be soluble enough to
+        measure this predicted effect. If the effect level exceeds the
+        water solubility by 10X, typically no effects at saturation (NES)
+        are reported.
+ 
+ 
+------------------------------
+Class Specific LogKow Cut-Offs
+------------------------------
+If the log Kow of the chemical is greater than the endpoint specific cut-offs
+presented below, then no effects at saturation are expected for those endpoints.
+ 
+Aliphatic Amines:
+----------------
+Maximum LogKow: 6.0 (Fish, Mysid LC50)
+Maximum LogKow: 5.0 (Daphnid LC50)
+Maximum LogKow: 7.0 (Green Algae EC50)
+Maximum LogKow: 8.0 (Fish, Daphnid ChV)
+Maximum LogKow: 7.0 (Green Algae ChV)
+ 
+Baseline Toxicity SAR Limitations:
+---------------------------------
+Maximum LogKow: 5.0 (Fish 96-hr LC50; Daphnid LC50)
+Maximum LogKow: 6.4 (Green Algae EC50)
+Maximum LogKow: 8.0 (ChV)
+ 
+
+
+
+

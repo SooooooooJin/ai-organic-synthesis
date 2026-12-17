@@ -1,0 +1,94 @@
+{
+  "substance": "propranolol",
+  "source": "EPI Suite 4.11 (MPBPWIN v1.43/1.44), SMILES 배치 실행",
+  "note": "SMILES 배치는 실험 데이터베이스를 조회하지 않아 모두 추정값이다. 실험값이 필요하면 CAS 번호로 다시 돌린다.",
+  "steps": [
+    {
+      "step": "U2",
+      "condition_temperature_C": 18.13,
+      "condition_rank": 2,
+      "species": [
+        {
+          "boiling_point_C": 99.01,
+          "boiling_point_method": "Adapted Stein and Brown Method",
+          "melting_point_C": -65.5,
+          "melting_point_method": "Mean Value",
+          "experimental_database": null,
+          "value_kind": "추정",
+          "smiles": "ClCC1CO1",
+          "role": "반응물",
+          "state_at_condition_temperature": "액체",
+          "status": "ok"
+        },
+        {
+          "boiling_point_C": 282.86,
+          "boiling_point_method": "Adapted Stein and Brown Method",
+          "melting_point_C": 67.72,
+          "melting_point_method": "Weighted Value",
+          "experimental_database": null,
+          "value_kind": "추정",
+          "smiles": "Oc1cccc2ccccc12",
+          "role": "반응물",
+          "state_at_condition_temperature": "고체",
+          "status": "ok"
+        },
+        {
+          "boiling_point_C": 318.99,
+          "boiling_point_method": "Adapted Stein and Brown Method",
+          "melting_point_C": 87.04,
+          "melting_point_method": "Mean Value",
+          "experimental_database": null,
+          "value_kind": "추정",
+          "smiles": "c1ccc2c(OCC3CO3)cccc2c1",
+          "role": "생성물",
+          "state_at_condition_temperature": "고체",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "step": "U1",
+      "condition_temperature_C": 56.46,
+      "condition_rank": 1,
+      "species": [
+        {
+          "boiling_point_C": 47.27,
+          "boiling_point_method": "Adapted Stein and Brown Method",
+          "melting_point_C": -83.69,
+          "melting_point_method": "Mean Value",
+          "experimental_database": null,
+          "value_kind": "추정",
+          "smiles": "CC(C)N",
+          "role": "반응물",
+          "state_at_condition_temperature": "기체",
+          "status": "ok"
+        },
+        {
+          "boiling_point_C": 318.99,
+          "boiling_point_method": "Adapted Stein and Brown Method",
+          "melting_point_C": 87.04,
+          "melting_point_method": "Mean Value",
+          "experimental_database": null,
+          "value_kind": "추정",
+          "smiles": "c1ccc2c(OCC3CO3)cccc2c1",
+          "role": "반응물",
+          "state_at_condition_temperature": "고체",
+          "status": "ok"
+        },
+        {
+          "boiling_point_C": 386.48,
+          "boiling_point_method": "Adapted Stein and Brown Method",
+          "melting_point_C": 132.76,
+          "melting_point_method": "Weighted Value",
+          "experimental_database": null,
+          "value_kind": "추정",
+          "smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+          "role": "생성물",
+          "state_at_condition_temperature": "고체",
+          "status": "ok"
+        }
+      ]
+    }
+  ],
+  "missing_from_batch": []
+}
